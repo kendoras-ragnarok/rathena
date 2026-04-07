@@ -34,11 +34,11 @@ Header:
   Version: 1
 
 Body:
-#  - Start: 20180502
-#    End: 20180529
-#    Rewards:
-#      - Day: 1
-#        ItemId: 22979
+  - Start: 20260401
+    End: 20260430
+    Rewards:
+      - Day: 1
+        ItemId: 22979
 #      - Day: 2
 #        ItemId: 6316
 #      - Day: 3
