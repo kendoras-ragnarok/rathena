@@ -138,29 +138,25 @@ Body:
         CostsHuman:
             Price: 100000
         CostDoram:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 8
         Value: 8
         CostsHuman:
             Price: 100000
         CostDoram:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 9
         Value: 9
         CostsHuman:
             Price: 100000
         CostDoram:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 10
         Value: 10
         CostsHuman:
             Price: 100000
         CostDoram:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 11
         Value: 11
         CostsHuman:
@@ -216,43 +212,35 @@ Body:
       - Index: 24
         Value: 24
         CostsHuman:
-            RequiredItem: New_Style_Coupon
-            RequiredItemBox: C_New_Style_Box
+            Price: 10000
       - Index: 25
         Value: 25
         CostsHuman:
-            RequiredItem: New_Style_Coupon
-            RequiredItemBox: C_New_Style_Box
+            Price: 10000
       - Index: 26
         Value: 26
         CostsHuman:
-            RequiredItem: New_Style_Coupon
-            RequiredItemBox: C_New_Style_Box
+            Price: 10000
       - Index: 27
         Value: 27
         CostsHuman:
-            RequiredItem: New_Style_Coupon
-            RequiredItemBox: C_New_Style_Box
+            Price: 10000
       - Index: 28
         Value: 28
         CostsHuman:
-            RequiredItem: J_Shop_Coupon
-            RequiredItemBox: J_Shop_Coupon_Box
+            Price: 10000
       - Index: 29
         Value: 29
         CostsHuman:
-            RequiredItem: J_Shop_Coupon
-            RequiredItemBox: J_Shop_Coupon_Box
+            Price: 10000
       - Index: 30
         Value: 30
         CostsHuman:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 31
         Value: 31
         CostsHuman:
-            RequiredItem: J_Shop_Coupon2
-            RequiredItemBox: J_Shop_Coupon2
+            Price: 10000
       - Index: 32
         Value: 32
         CostsHuman:
@@ -5722,13 +5710,13 @@ Body:
       - Index: 2
         Value: Rune_Knight_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Dragon_Knight: True
       - Index: 3
         Value: Rune_Knight_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Dragon_Knight: True
       - Index: 4
@@ -5738,13 +5726,13 @@ Body:
       - Index: 5
         Value: Mechanic_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Meister: True
       - Index: 6
         Value: Mechanic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Meister: True
       - Index: 7
@@ -5754,13 +5742,13 @@ Body:
       - Index: 8
         Value: Guillotine_Cross_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shadow_Cross: True
       - Index: 9
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shadow_Cross: True
       - Index: 10
@@ -5770,13 +5758,13 @@ Body:
       - Index: 11
         Value: Warlock_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Arch_Mage: True
       - Index: 12
         Value: Warlock_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Arch_Mage: True
       - Index: 13
@@ -5786,13 +5774,13 @@ Body:
       - Index: 14
         Value: Arch_Bishop_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Cardinal: True
       - Index: 15
         Value: Archbishop_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Cardinal: True
       - Index: 16
@@ -5802,13 +5790,13 @@ Body:
       - Index: 17
         Value: Ranger_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Windhawk: True
       - Index: 18
         Value: Ranger_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Windhawk: True
       - Index: 19
@@ -5818,13 +5806,13 @@ Body:
       - Index: 20
         Value: Royal_Guard_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Imperial_Guard: True
       - Index: 21
         Value: Royal_Guard_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Imperial_Guard: True
       - Index: 22
@@ -5834,13 +5822,13 @@ Body:
       - Index: 23
         Value: Genetic_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Biolo: True
       - Index: 24
         Value: Genetic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Biolo: True
       - Index: 25
@@ -5850,13 +5838,13 @@ Body:
       - Index: 26
         Value: Shadow_Chaser_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Abyss_Chaser: True
       - Index: 27
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Abyss_Chaser: True
       - Index: 28
@@ -5866,13 +5854,13 @@ Body:
       - Index: 29
         Value: Sorcerer_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Elemental_Master: True
       - Index: 30
         Value: Sorcerer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Elemental_Master: True
       - Index: 31
@@ -5882,13 +5870,13 @@ Body:
       - Index: 32
         Value: Sura_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Inquisitor: True
       - Index: 33
         Value: Sura_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Inquisitor: True
       - Index: 34
@@ -5898,13 +5886,13 @@ Body:
       - Index: 35
         Value: Minstrel_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Troubadour: True
       - Index: 36
         Value: Minstrel_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Troubadour: True
       - Index: 37
@@ -5914,13 +5902,13 @@ Body:
       - Index: 38
         Value: Wanderer_T
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Trouvere: True
       - Index: 39
         Value: Wanderer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Trouvere: True
       - Index: 40
@@ -5930,7 +5918,7 @@ Body:
       - Index: 41
         Value: Rune_Knight_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Rune_Knight_T: True
       - Index: 42
@@ -5940,7 +5928,7 @@ Body:
       - Index: 43
         Value: Rune_Knight_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Rune_Knight: True
       - Index: 44
@@ -5950,7 +5938,7 @@ Body:
       - Index: 45
         Value: Rune_Knight_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Rune_Knight: True
       - Index: 46
@@ -5960,7 +5948,7 @@ Body:
       - Index: 47
         Value: Mechanic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Mechanic_T: True
       - Index: 48
@@ -5970,7 +5958,7 @@ Body:
       - Index: 49
         Value: Mechanic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Mechanic: True
       - Index: 50
@@ -5980,7 +5968,7 @@ Body:
       - Index: 51
         Value: Mechanic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Mechanic: True
       - Index: 52
@@ -5990,7 +5978,7 @@ Body:
       - Index: 53
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Guillotine_Cross_T: True
       - Index: 54
@@ -6000,7 +5988,7 @@ Body:
       - Index: 55
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Guillotine_Cross: True
       - Index: 56
@@ -6010,7 +5998,7 @@ Body:
       - Index: 57
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Guillotine_Cross: True
       - Index: 58
@@ -6020,7 +6008,7 @@ Body:
       - Index: 59
         Value: Warlock_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Warlock_T: True
       - Index: 60
@@ -6030,7 +6018,7 @@ Body:
       - Index: 61
         Value: Warlock_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Warlock: True
       - Index: 62
@@ -6040,7 +6028,7 @@ Body:
       - Index: 63
         Value: Warlock_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Warlock: True
       - Index: 64
@@ -6050,7 +6038,7 @@ Body:
       - Index: 65
         Value: Archbishop_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Arch_Bishop_T: True
       - Index: 66
@@ -6060,7 +6048,7 @@ Body:
       - Index: 67
         Value: Archbishop_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Arch_Bishop: True
       - Index: 68
@@ -6070,7 +6058,7 @@ Body:
       - Index: 69
         Value: Archbishop_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Arch_Bishop: True
       - Index: 70
@@ -6080,7 +6068,7 @@ Body:
       - Index: 71
         Value: Ranger_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Ranger_T: True
       - Index: 72
@@ -6090,7 +6078,7 @@ Body:
       - Index: 73
         Value: Ranger_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Ranger: True
       - Index: 74
@@ -6100,7 +6088,7 @@ Body:
       - Index: 75
         Value: Ranger_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Ranger: True
       - Index: 76
@@ -6110,7 +6098,7 @@ Body:
       - Index: 77
         Value: Royal_Guard_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Royal_Guard_T: True
       - Index: 78
@@ -6120,7 +6108,7 @@ Body:
       - Index: 79
         Value: Royal_Guard_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Royal_Guard: True
       - Index: 80
@@ -6130,7 +6118,7 @@ Body:
       - Index: 81
         Value: Royal_Guard_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Royal_Guard: True
       - Index: 82
@@ -6140,7 +6128,7 @@ Body:
       - Index: 83
         Value: Genetic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Genetic_T: True
       - Index: 84
@@ -6150,7 +6138,7 @@ Body:
       - Index: 85
         Value: Genetic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Genetic: True
       - Index: 86
@@ -6160,7 +6148,7 @@ Body:
       - Index: 87
         Value: Genetic_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Genetic: True
       - Index: 88
@@ -6170,7 +6158,7 @@ Body:
       - Index: 89
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shadow_Chaser_T: True
       - Index: 90
@@ -6180,7 +6168,7 @@ Body:
       - Index: 91
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shadow_Chaser: True
       - Index: 92
@@ -6190,7 +6178,7 @@ Body:
       - Index: 93
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Shadow_Chaser: True
       - Index: 94
@@ -6200,7 +6188,7 @@ Body:
       - Index: 95
         Value: Sorcerer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Sorcerer_T: True
       - Index: 96
@@ -6210,7 +6198,7 @@ Body:
       - Index: 97
         Value: Sorcerer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Sorcerer: True
       - Index: 98
@@ -6220,7 +6208,7 @@ Body:
       - Index: 99
         Value: Sorcerer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Sorcerer: True
       - Index: 100
@@ -6230,7 +6218,7 @@ Body:
       - Index: 101
         Value: Sura_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Sura_T: True
       - Index: 102
@@ -6240,7 +6228,7 @@ Body:
       - Index: 103
         Value: Sura_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Sura: True
       - Index: 104
@@ -6250,7 +6238,7 @@ Body:
       - Index: 105
         Value: Sura_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Sura: True
       - Index: 106
@@ -6260,7 +6248,7 @@ Body:
       - Index: 107
         Value: Minstrel_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Minstrel_T: True
       - Index: 108
@@ -6270,7 +6258,7 @@ Body:
       - Index: 109
         Value: Minstrel_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Minstrel: True
       - Index: 110
@@ -6280,7 +6268,7 @@ Body:
       - Index: 111
         Value: Minstrel_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Minstrel: True
       - Index: 112
@@ -6290,7 +6278,7 @@ Body:
       - Index: 113
         Value: Wanderer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Wanderer_T: True
       - Index: 114
@@ -6300,7 +6288,7 @@ Body:
       - Index: 115
         Value: Wanderer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Wanderer: True
       - Index: 116
@@ -6310,7 +6298,7 @@ Body:
       - Index: 117
         Value: Wanderer_2nd
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Baby_Wanderer: True
       - Index: 118
@@ -6320,7 +6308,7 @@ Body:
       - Index: 119
         Value: Star_Emperor
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Sky_Emperor: True
       - Index: 120
@@ -6330,7 +6318,7 @@ Body:
       - Index: 121
         Value: Soul_Reaper
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Soul_Ascetic: True
       - Index: 122
@@ -6340,7 +6328,7 @@ Body:
       - Index: 123
         Value: Kagerou
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shinkiro: True
       - Index: 124
@@ -6350,7 +6338,7 @@ Body:
       - Index: 125
         Value: Oboro
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Shiranui: True
       - Index: 126
@@ -6360,7 +6348,7 @@ Body:
       - Index: 127
         Value: Rebellion
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Night_Watch: True
       - Index: 128
@@ -6370,7 +6358,7 @@ Body:
       - Index: 129
         Value: Super_Novice_E
         CostsHuman:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Hyper_Novice: True
       - Index: 130
@@ -6380,6 +6368,6 @@ Body:
       - Index: 131
         Value: Summoner
         CostsDoram:
-            RequiredItem: Costume_Ticket
+            Price: 10000
         RequiredJobs:
             Spirit_Handler: True
