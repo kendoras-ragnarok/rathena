@@ -50,241 +50,253 @@ Body:
       - Index: 1
         Value: 1
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 2
         Value: 2
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 3
         Value: 3
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 4
         Value: 4
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 5
         Value: 5
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 6
         Value: 6
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 7
         Value: 7
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 8
         Value: 8
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
   - Look: Hair
     Options:
       - Index: 1
         Value: 1
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 2
         Value: 2
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 3
         Value: 3
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 4
         Value: 4
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 5
         Value: 5
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 6
         Value: 6
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostsDoram:
-            Price: 10000
+            Price: 100000
       - Index: 7
         Value: 7
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostDoram:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 8
         Value: 8
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostDoram:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 9
         Value: 9
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostDoram:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 10
         Value: 10
         CostsHuman:
-            Price: 10000
+            Price: 100000
         CostDoram:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 11
         Value: 11
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 12
         Value: 12
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 13
         Value: 13
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 14
         Value: 14
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 15
         Value: 15
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 16
         Value: 16
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 17
         Value: 17
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 18
         Value: 18
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 19
         Value: 19
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 20
         Value: 20
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 21
         Value: 21
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 22
         Value: 22
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 23
         Value: 23
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 24
         Value: 24
         CostsHuman:
-            Price: 10000
+            RequiredItem: New_Style_Coupon
+            RequiredItemBox: C_New_Style_Box
       - Index: 25
         Value: 25
         CostsHuman:
-            Price: 10000
+            RequiredItem: New_Style_Coupon
+            RequiredItemBox: C_New_Style_Box
       - Index: 26
         Value: 26
         CostsHuman:
-            Price: 10000
+            RequiredItem: New_Style_Coupon
+            RequiredItemBox: C_New_Style_Box
       - Index: 27
         Value: 27
         CostsHuman:
-            Price: 10000
+            RequiredItem: New_Style_Coupon
+            RequiredItemBox: C_New_Style_Box
       - Index: 28
         Value: 28
         CostsHuman:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon
+            RequiredItemBox: J_Shop_Coupon_Box
       - Index: 29
         Value: 29
         CostsHuman:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon
+            RequiredItemBox: J_Shop_Coupon_Box
       - Index: 30
         Value: 30
         CostsHuman:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 31
         Value: 31
         CostsHuman:
-            Price: 10000
+            RequiredItem: J_Shop_Coupon2
+            RequiredItemBox: J_Shop_Coupon2
       - Index: 32
         Value: 32
         CostsHuman:
-            Price: 10000
+            Price: 100000
       - Index: 33
         Value: 33
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 34
         Value: 34
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 35
         Value: 35
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 36
         Value: 36
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 37
         Value: 37
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 38
         Value: 38
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 39
         Value: 39
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 40
         Value: 40
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 41
         Value: 41
         CostsHuman:
-            Price: 30000
+            Price: 3000000
       - Index: 42
         Value: 42
         CostsHuman:
-            Price: 30000
+            Price: 3000000
   - Look: Clothes_Color
     Options:
       - Index: 1
@@ -294,105 +306,5413 @@ Body:
         CostsDoram:
             Price: 10000
       - Index: 2
+        Value: 1
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 3
         Value: 2
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
-      - Index: 3
+      - Index: 4
         Value: 3
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
-      - Index: 4
+      - Index: 5
         Value: 4
         CostsHuman:
             Price: 10000
-      - Index: 5
+        CostsDoram:
+            Price: 10000
+      - Index: 6
         Value: 5
         CostsHuman:
             Price: 10000
-      - Index: 6
+        CostsDoram:
+            Price: 10000
+      - Index: 7
         Value: 6
         CostsHuman:
             Price: 10000
-      - Index: 7
+        CostsDoram:
+            Price: 10000
+      - Index: 8
         Value: 7
         CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 9
+        Value: 8
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 10
+        Value: 9
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 11
+        Value: 10
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 12
+        Value: 11
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 13
+        Value: 12
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 14
+        Value: 13
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 15
+        Value: 14
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 16
+        Value: 15
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 17
+        Value: 16
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 18
+        Value: 17
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 19
+        Value: 18
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 20
+        Value: 19
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 21
+        Value: 20
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 22
+        Value: 21
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 23
+        Value: 22
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 24
+        Value: 23
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 25
+        Value: 24
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 26
+        Value: 25
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 27
+        Value: 26
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 28
+        Value: 27
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 29
+        Value: 28
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 30
+        Value: 29
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 31
+        Value: 30
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 32
+        Value: 31
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 33
+        Value: 32
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 34
+        Value: 33
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 35
+        Value: 34
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 36
+        Value: 35
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 37
+        Value: 36
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 38
+        Value: 37
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 39
+        Value: 38
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 40
+        Value: 39
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 41
+        Value: 40
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 42
+        Value: 41
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 43
+        Value: 42
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 44
+        Value: 43
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 45
+        Value: 44
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 46
+        Value: 45
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 47
+        Value: 46
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 48
+        Value: 47
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 49
+        Value: 48
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 50
+        Value: 49
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 51
+        Value: 50
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 52
+        Value: 51
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 53
+        Value: 52
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 54
+        Value: 53
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 55
+        Value: 54
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 56
+        Value: 55
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 57
+        Value: 56
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 58
+        Value: 57
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 59
+        Value: 58
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 60
+        Value: 59
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 61
+        Value: 60
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 62
+        Value: 61
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 63
+        Value: 62
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 64
+        Value: 63
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 65
+        Value: 64
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 66
+        Value: 65
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 67
+        Value: 66
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 68
+        Value: 67
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 69
+        Value: 68
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 70
+        Value: 69
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 71
+        Value: 70
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 72
+        Value: 71
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 73
+        Value: 72
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 74
+        Value: 73
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 75
+        Value: 74
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 76
+        Value: 75
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 77
+        Value: 76
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 78
+        Value: 77
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 79
+        Value: 78
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 80
+        Value: 79
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 81
+        Value: 80
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 82
+        Value: 81
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 83
+        Value: 82
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 84
+        Value: 83
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 85
+        Value: 84
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 86
+        Value: 85
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 87
+        Value: 86
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 88
+        Value: 87
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 89
+        Value: 88
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 90
+        Value: 89
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 91
+        Value: 90
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 92
+        Value: 91
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 93
+        Value: 92
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 94
+        Value: 93
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 95
+        Value: 94
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 96
+        Value: 95
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 97
+        Value: 96
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 98
+        Value: 97
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 99
+        Value: 98
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 100
+        Value: 99
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 101
+        Value: 100
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 102
+        Value: 101
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 103
+        Value: 102
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 104
+        Value: 103
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 105
+        Value: 104
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 106
+        Value: 105
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 107
+        Value: 106
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 108
+        Value: 107
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 109
+        Value: 108
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 110
+        Value: 109
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 111
+        Value: 110
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 112
+        Value: 111
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 113
+        Value: 112
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 114
+        Value: 113
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 115
+        Value: 114
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 116
+        Value: 115
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 117
+        Value: 116
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 118
+        Value: 117
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 119
+        Value: 118
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 120
+        Value: 119
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 121
+        Value: 120
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 122
+        Value: 121
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 123
+        Value: 122
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 124
+        Value: 123
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 125
+        Value: 124
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 126
+        Value: 125
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 127
+        Value: 126
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 128
+        Value: 127
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 129
+        Value: 128
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 130
+        Value: 129
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 131
+        Value: 130
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 132
+        Value: 131
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 133
+        Value: 132
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 134
+        Value: 133
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 135
+        Value: 134
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 136
+        Value: 135
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 137
+        Value: 136
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 138
+        Value: 137
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 139
+        Value: 138
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 140
+        Value: 139
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 141
+        Value: 140
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 142
+        Value: 141
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 143
+        Value: 142
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 144
+        Value: 143
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 145
+        Value: 144
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 146
+        Value: 145
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 147
+        Value: 146
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 148
+        Value: 147
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 149
+        Value: 148
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 150
+        Value: 149
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 151
+        Value: 150
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 152
+        Value: 151
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 153
+        Value: 152
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 154
+        Value: 153
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 155
+        Value: 154
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 156
+        Value: 155
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 157
+        Value: 156
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 158
+        Value: 157
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 159
+        Value: 158
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 160
+        Value: 159
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 161
+        Value: 160
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 162
+        Value: 161
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 163
+        Value: 162
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 164
+        Value: 163
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 165
+        Value: 164
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 166
+        Value: 165
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 167
+        Value: 166
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 168
+        Value: 167
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 169
+        Value: 168
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 170
+        Value: 169
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 171
+        Value: 170
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 172
+        Value: 171
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 173
+        Value: 172
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 174
+        Value: 173
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 175
+        Value: 174
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 176
+        Value: 175
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 177
+        Value: 176
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 178
+        Value: 177
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 179
+        Value: 178
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 180
+        Value: 179
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 181
+        Value: 180
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 182
+        Value: 181
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 183
+        Value: 182
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 184
+        Value: 183
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 185
+        Value: 184
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 186
+        Value: 185
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 187
+        Value: 186
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 188
+        Value: 187
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 189
+        Value: 188
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 190
+        Value: 189
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 191
+        Value: 190
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 192
+        Value: 191
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 193
+        Value: 192
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 194
+        Value: 193
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 195
+        Value: 194
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 196
+        Value: 195
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 197
+        Value: 196
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 198
+        Value: 197
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 199
+        Value: 198
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 200
+        Value: 199
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 201
+        Value: 200
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 202
+        Value: 201
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 203
+        Value: 202
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 204
+        Value: 203
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 205
+        Value: 204
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 206
+        Value: 205
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 207
+        Value: 206
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 208
+        Value: 207
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 209
+        Value: 208
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 210
+        Value: 209
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 211
+        Value: 210
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 212
+        Value: 211
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 213
+        Value: 212
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 214
+        Value: 213
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 215
+        Value: 214
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 216
+        Value: 215
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 217
+        Value: 216
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 218
+        Value: 217
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 219
+        Value: 218
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 220
+        Value: 219
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 221
+        Value: 220
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 222
+        Value: 221
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 223
+        Value: 222
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 224
+        Value: 223
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 225
+        Value: 224
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 226
+        Value: 225
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 227
+        Value: 226
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 228
+        Value: 227
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 229
+        Value: 228
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 230
+        Value: 229
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 231
+        Value: 230
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 232
+        Value: 231
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 233
+        Value: 232
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 234
+        Value: 233
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 235
+        Value: 234
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 236
+        Value: 235
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 237
+        Value: 236
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 238
+        Value: 237
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 239
+        Value: 238
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 240
+        Value: 239
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 241
+        Value: 240
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 242
+        Value: 241
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 243
+        Value: 242
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 244
+        Value: 243
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 245
+        Value: 244
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 246
+        Value: 245
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 247
+        Value: 246
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 248
+        Value: 247
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 249
+        Value: 248
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 250
+        Value: 249
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 251
+        Value: 250
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 252
+        Value: 251
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 253
+        Value: 252
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 254
+        Value: 253
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 255
+        Value: 254
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 256
+        Value: 255
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 257
+        Value: 256
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 258
+        Value: 257
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 259
+        Value: 258
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 260
+        Value: 259
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 261
+        Value: 260
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 262
+        Value: 261
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 263
+        Value: 262
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 264
+        Value: 263
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 265
+        Value: 264
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 266
+        Value: 265
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 267
+        Value: 266
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 268
+        Value: 267
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 269
+        Value: 268
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 270
+        Value: 269
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 271
+        Value: 270
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 272
+        Value: 271
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 273
+        Value: 272
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 274
+        Value: 273
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 275
+        Value: 274
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 276
+        Value: 275
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 277
+        Value: 276
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 278
+        Value: 277
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 279
+        Value: 278
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 280
+        Value: 279
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 281
+        Value: 280
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 282
+        Value: 281
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 283
+        Value: 282
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 284
+        Value: 283
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 285
+        Value: 284
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 286
+        Value: 285
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 287
+        Value: 286
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 288
+        Value: 287
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 289
+        Value: 288
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 290
+        Value: 289
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 291
+        Value: 290
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 292
+        Value: 291
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 293
+        Value: 292
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 294
+        Value: 293
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 295
+        Value: 294
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 296
+        Value: 295
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 297
+        Value: 296
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 298
+        Value: 297
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 299
+        Value: 298
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 300
+        Value: 299
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 301
+        Value: 300
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 302
+        Value: 301
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 303
+        Value: 302
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 304
+        Value: 303
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 305
+        Value: 304
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 306
+        Value: 305
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 307
+        Value: 306
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 308
+        Value: 307
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 309
+        Value: 308
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 310
+        Value: 309
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 311
+        Value: 310
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 312
+        Value: 311
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 313
+        Value: 312
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 314
+        Value: 313
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 315
+        Value: 314
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 316
+        Value: 315
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 317
+        Value: 316
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 318
+        Value: 317
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 319
+        Value: 318
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 320
+        Value: 319
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 321
+        Value: 320
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 322
+        Value: 321
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 323
+        Value: 322
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 324
+        Value: 323
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 325
+        Value: 324
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 326
+        Value: 325
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 327
+        Value: 326
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 328
+        Value: 327
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 329
+        Value: 328
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 330
+        Value: 329
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 331
+        Value: 330
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 332
+        Value: 331
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 333
+        Value: 332
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 334
+        Value: 333
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 335
+        Value: 334
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 336
+        Value: 335
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 337
+        Value: 336
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 338
+        Value: 337
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 339
+        Value: 338
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 340
+        Value: 339
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 341
+        Value: 340
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 342
+        Value: 341
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 343
+        Value: 342
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 344
+        Value: 343
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 345
+        Value: 344
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 346
+        Value: 345
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 347
+        Value: 346
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 348
+        Value: 347
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 349
+        Value: 348
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 350
+        Value: 349
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 351
+        Value: 350
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 352
+        Value: 351
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 353
+        Value: 352
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 354
+        Value: 353
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 355
+        Value: 354
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 356
+        Value: 355
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 357
+        Value: 356
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 358
+        Value: 357
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 359
+        Value: 358
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 360
+        Value: 359
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 361
+        Value: 360
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 362
+        Value: 361
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 363
+        Value: 362
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 364
+        Value: 363
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 365
+        Value: 364
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 366
+        Value: 365
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 367
+        Value: 366
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 368
+        Value: 367
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 369
+        Value: 368
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 370
+        Value: 369
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 371
+        Value: 370
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 372
+        Value: 371
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 373
+        Value: 372
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 374
+        Value: 373
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 375
+        Value: 374
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 376
+        Value: 375
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 377
+        Value: 376
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 378
+        Value: 377
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 379
+        Value: 378
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 380
+        Value: 379
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 381
+        Value: 380
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 382
+        Value: 381
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 383
+        Value: 382
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 384
+        Value: 383
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 385
+        Value: 384
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 386
+        Value: 385
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 387
+        Value: 386
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 388
+        Value: 387
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 389
+        Value: 388
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 390
+        Value: 389
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 391
+        Value: 390
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 392
+        Value: 391
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 393
+        Value: 392
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 394
+        Value: 393
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 395
+        Value: 394
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 396
+        Value: 395
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 397
+        Value: 396
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 398
+        Value: 397
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 399
+        Value: 398
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 400
+        Value: 399
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 401
+        Value: 400
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 402
+        Value: 401
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 403
+        Value: 402
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 404
+        Value: 403
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 405
+        Value: 404
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 406
+        Value: 405
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 407
+        Value: 406
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 408
+        Value: 407
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 409
+        Value: 408
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 410
+        Value: 409
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 411
+        Value: 410
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 412
+        Value: 411
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 413
+        Value: 412
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 414
+        Value: 413
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 415
+        Value: 414
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 416
+        Value: 415
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 417
+        Value: 416
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 418
+        Value: 417
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 419
+        Value: 418
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 420
+        Value: 419
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 421
+        Value: 420
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 422
+        Value: 421
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 423
+        Value: 422
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 424
+        Value: 423
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 425
+        Value: 424
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 426
+        Value: 425
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 427
+        Value: 426
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 428
+        Value: 427
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 429
+        Value: 428
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 430
+        Value: 429
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 431
+        Value: 430
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 432
+        Value: 431
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 433
+        Value: 432
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 434
+        Value: 433
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 435
+        Value: 434
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 436
+        Value: 435
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 437
+        Value: 436
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 438
+        Value: 437
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 439
+        Value: 438
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 440
+        Value: 439
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 441
+        Value: 440
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 442
+        Value: 441
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 443
+        Value: 442
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 444
+        Value: 443
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 445
+        Value: 444
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 446
+        Value: 445
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 447
+        Value: 446
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 448
+        Value: 447
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 449
+        Value: 448
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 450
+        Value: 449
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 451
+        Value: 450
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 452
+        Value: 451
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 453
+        Value: 452
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 454
+        Value: 453
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 455
+        Value: 454
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 456
+        Value: 455
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 457
+        Value: 456
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 458
+        Value: 457
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 459
+        Value: 458
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 460
+        Value: 459
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 461
+        Value: 460
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 462
+        Value: 461
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 463
+        Value: 462
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 464
+        Value: 463
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 465
+        Value: 464
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 466
+        Value: 465
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 467
+        Value: 466
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 468
+        Value: 467
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 469
+        Value: 468
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 470
+        Value: 469
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 471
+        Value: 470
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 472
+        Value: 471
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 473
+        Value: 472
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 474
+        Value: 473
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 475
+        Value: 474
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 476
+        Value: 475
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 477
+        Value: 476
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 478
+        Value: 477
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 479
+        Value: 478
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 480
+        Value: 479
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 481
+        Value: 480
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 482
+        Value: 481
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 483
+        Value: 482
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 484
+        Value: 483
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 485
+        Value: 484
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 486
+        Value: 485
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 487
+        Value: 486
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 488
+        Value: 487
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 489
+        Value: 488
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 490
+        Value: 489
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 491
+        Value: 490
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 492
+        Value: 491
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 493
+        Value: 492
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 494
+        Value: 493
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 495
+        Value: 494
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 496
+        Value: 495
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 497
+        Value: 496
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 498
+        Value: 497
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 499
+        Value: 498
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 500
+        Value: 499
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 501
+        Value: 500
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 502
+        Value: 501
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 503
+        Value: 502
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 504
+        Value: 503
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 505
+        Value: 504
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 506
+        Value: 505
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 507
+        Value: 506
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 508
+        Value: 507
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 509
+        Value: 508
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 510
+        Value: 509
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 511
+        Value: 510
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 512
+        Value: 511
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 513
+        Value: 512
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 514
+        Value: 513
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 515
+        Value: 514
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 516
+        Value: 515
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 517
+        Value: 516
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 518
+        Value: 517
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 519
+        Value: 518
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 520
+        Value: 519
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 521
+        Value: 520
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 522
+        Value: 521
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 523
+        Value: 522
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 524
+        Value: 523
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 525
+        Value: 524
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 526
+        Value: 525
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 527
+        Value: 526
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 528
+        Value: 527
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 529
+        Value: 528
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 530
+        Value: 529
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 531
+        Value: 530
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 532
+        Value: 531
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 533
+        Value: 532
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 534
+        Value: 533
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 535
+        Value: 534
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 536
+        Value: 535
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 537
+        Value: 536
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 538
+        Value: 537
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 539
+        Value: 538
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 540
+        Value: 539
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 541
+        Value: 540
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 542
+        Value: 541
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 543
+        Value: 542
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 544
+        Value: 543
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 545
+        Value: 544
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 546
+        Value: 545
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 547
+        Value: 546
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 548
+        Value: 547
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 549
+        Value: 548
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 550
+        Value: 549
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 551
+        Value: 550
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 552
+        Value: 551
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 553
+        Value: 552
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 554
+        Value: 553
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 555
+        Value: 554
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 556
+        Value: 555
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 557
+        Value: 556
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 558
+        Value: 557
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 559
+        Value: 558
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 560
+        Value: 559
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 561
+        Value: 560
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 562
+        Value: 561
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 563
+        Value: 562
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 564
+        Value: 563
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 565
+        Value: 564
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 566
+        Value: 565
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 567
+        Value: 566
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 568
+        Value: 567
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 569
+        Value: 568
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 570
+        Value: 569
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 571
+        Value: 570
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 572
+        Value: 571
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 573
+        Value: 572
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 574
+        Value: 573
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 575
+        Value: 574
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 576
+        Value: 575
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 577
+        Value: 576
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 578
+        Value: 577
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 579
+        Value: 578
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 580
+        Value: 579
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 581
+        Value: 580
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 582
+        Value: 581
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 583
+        Value: 582
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 584
+        Value: 583
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 585
+        Value: 584
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 586
+        Value: 585
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 587
+        Value: 586
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 588
+        Value: 587
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 589
+        Value: 588
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 590
+        Value: 589
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 591
+        Value: 590
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 592
+        Value: 591
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 593
+        Value: 592
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 594
+        Value: 593
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 595
+        Value: 594
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 596
+        Value: 595
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 597
+        Value: 596
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 598
+        Value: 597
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 599
+        Value: 598
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 600
+        Value: 599
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 601
+        Value: 600
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 602
+        Value: 601
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 603
+        Value: 602
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 604
+        Value: 603
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 605
+        Value: 604
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 606
+        Value: 605
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 607
+        Value: 606
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 608
+        Value: 607
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 609
+        Value: 608
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 610
+        Value: 609
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 611
+        Value: 610
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 612
+        Value: 611
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 613
+        Value: 612
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 614
+        Value: 613
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 615
+        Value: 614
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 616
+        Value: 615
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 617
+        Value: 616
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 618
+        Value: 617
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 619
+        Value: 618
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 620
+        Value: 619
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 621
+        Value: 620
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 622
+        Value: 621
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 623
+        Value: 622
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 624
+        Value: 623
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 625
+        Value: 624
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 626
+        Value: 625
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 627
+        Value: 626
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 628
+        Value: 627
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 629
+        Value: 628
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 630
+        Value: 629
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 631
+        Value: 630
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 632
+        Value: 631
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 633
+        Value: 632
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 634
+        Value: 633
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 635
+        Value: 634
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 636
+        Value: 635
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 637
+        Value: 636
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 638
+        Value: 637
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 639
+        Value: 638
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 640
+        Value: 639
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 641
+        Value: 640
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 642
+        Value: 641
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 643
+        Value: 642
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 644
+        Value: 643
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 645
+        Value: 644
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 646
+        Value: 645
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 647
+        Value: 646
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 648
+        Value: 647
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 649
+        Value: 648
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 650
+        Value: 649
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 651
+        Value: 650
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 652
+        Value: 651
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 653
+        Value: 652
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 654
+        Value: 653
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 655
+        Value: 654
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 656
+        Value: 655
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 657
+        Value: 656
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 658
+        Value: 657
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 659
+        Value: 658
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 660
+        Value: 659
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 661
+        Value: 660
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 662
+        Value: 661
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 663
+        Value: 662
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 664
+        Value: 663
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 665
+        Value: 664
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 666
+        Value: 665
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 667
+        Value: 666
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 668
+        Value: 667
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 669
+        Value: 668
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 670
+        Value: 669
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 671
+        Value: 670
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 672
+        Value: 671
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 673
+        Value: 672
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 674
+        Value: 673
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 675
+        Value: 674
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 676
+        Value: 675
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 677
+        Value: 676
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 678
+        Value: 677
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 679
+        Value: 678
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 680
+        Value: 679
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 681
+        Value: 680
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 682
+        Value: 681
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 683
+        Value: 682
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 684
+        Value: 683
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 685
+        Value: 684
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 686
+        Value: 685
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 687
+        Value: 686
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 688
+        Value: 687
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 689
+        Value: 688
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 690
+        Value: 689
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 691
+        Value: 690
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 692
+        Value: 691
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 693
+        Value: 692
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 694
+        Value: 693
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 695
+        Value: 694
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 696
+        Value: 695
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 697
+        Value: 696
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 698
+        Value: 697
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 699
+        Value: 698
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 700
+        Value: 699
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
             Price: 10000
   - Look: Head_Top
     Options:
       - Index: 1
-        Value: Hat
+        Value: C_Twin_Milkyway
         CostsHuman:
-            Price: 1000
+            Price: 10000
         CostsDoram:
-            Price: 1000
+            Price: 10000
       - Index: 2
-        Value: Ribbon
+        Value: C_Twin_Milkyway_N
         CostsHuman:
-            Price: 800
+            Price: 10000
         CostsDoram:
-            Price: 800
+            Price: 10000
       - Index: 3
-        Value: Bandana
+        Value: C_Wonderful_Long
         CostsHuman:
-            Price: 400
+            Price: 10000
         CostsDoram:
-            Price: 400
+            Price: 10000
+      - Index: 4
+        Value: C_Wonderful_Long_N
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 5
+        Value: C_CB_Fullb_Twosideup
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 6
+        Value: C_Deep_You_N
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 7
+        Value: C_WH_Fox_Hood_Twin_N
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 8
+        Value: C_RAM_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 9
+        Value: C_RAM_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 10
+        Value: C_RAM_Hair_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 11
+        Value: C_RAM_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 12
+        Value: C_RAM_Hair_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 13
+        Value: C_RAM_Hair_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 14
+        Value: C_RAM_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 15
+        Value: C_RAM_Hair_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 16
+        Value: C_HN_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 17
+        Value: C_HN_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 18
+        Value: C_HN_Hair_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 19
+        Value: C_HN_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 20
+        Value: C_HN_Hair_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 21
+        Value: C_HN_Hair_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 22
+        Value: C_HN_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 23
+        Value: C_HN_Hair_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 24
+        Value: C_S_Two_Side_Up_BLP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 25
+        Value: C_S_Two_Side_Up_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 26
+        Value: C_S_Two_Side_Up_BDP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 27
+        Value: C_S_Two_Side_Up_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 28
+        Value: C_Traditors_Low_Tail
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 29
+        Value: C_Bell_Cat_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 30
+        Value: C_Cha_Ex_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 31
+        Value: C_Signon_Loop
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 32
+        Value: C_Chewy_Low_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 33
+        Value: C_Neon_Half_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 34
+        Value: C_RA_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 35
+        Value: C_RA_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 36
+        Value: C_RA_Hair_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 37
+        Value: C_RA_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 38
+        Value: C_RA_Hair_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 39
+        Value: C_RA_Hair_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 40
+        Value: C_RA_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 41
+        Value: C_RA_Hair_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 42
+        Value: C_MN_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 43
+        Value: C_MN_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 44
+        Value: C_MN_Hair_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 45
+        Value: C_MN_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 46
+        Value: C_MN_Hair_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 47
+        Value: C_MN_Hair_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 48
+        Value: C_MN_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 49
+        Value: C_MN_Hair_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 50
+        Value: C_GCM_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 51
+        Value: C_GCM_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 52
+        Value: C_GCM_Hair_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 53
+        Value: C_GCM_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 54
+        Value: C_GCM_Hair_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 55
+        Value: C_GCM_Hair_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 56
+        Value: C_GCM_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 57
+        Value: C_GCM_Hair_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 58
+        Value: C_Rose_Wave_SVB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 59
+        Value: C_Rose_Wave_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 60
+        Value: C_Rose_Wave_BDP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 61
+        Value: C_Rose_Wave_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 62
+        Value: C_GC_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 63
+        Value: C_TV_Hair_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 64
+        Value: C_Ocean_Color_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 65
+        Value: C_Skia_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 66
+        Value: C_Eternal_Rose
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 67
+        Value: C_Twinkle_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 68
+        Value: C_Starry_Long_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 69
+        Value: C_Twinkle_Twin_B
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 70
+        Value: C_Dreaming_Rose_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 71
+        Value: C_WL_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 72
+        Value: C_WL_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 73
+        Value: C_WL_Hair_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 74
+        Value: C_WL_Hair_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 75
+        Value: C_WL_Hair_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 76
+        Value: C_WL_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 77
+        Value: C_WL_Hair_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 78
+        Value: C_WL_Hair_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 79
+        Value: C_Rocking_Short
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 80
+        Value: C_Twinkle_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 81
+        Value: C_Silky_Long_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 82
+        Value: C_Silky_Long_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 83
+        Value: C_Long_Wave_LBW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 84
+        Value: C_WL_Hair_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 85
+        Value: C_Inner_Color_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 86
+        Value: C_Hair_Bun_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 87
+        Value: C_White_Corone
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 88
+        Value: C_Long_Wave_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 89
+        Value: C_Long_Wave_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 90
+        Value: C_OneEyedJack
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 91
+        Value: C_YL_Cat_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 92
+        Value: C_WH_Cat_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 93
+        Value: C_Blink_Eyes_Forest
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 94
+        Value: C_Blink_Eyes_WH_Serpent
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 95
+        Value: C_Eyes_Closed
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 96
+        Value: C_Eyes_Phen
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 97
+        Value: C_Blink_Eyes_A_Dragon
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 98
+        Value: C_Blink_Eyes_Bloody
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 99
+        Value: C_Star_Eyepatch
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 100
+        Value: C_Intake_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 101
+        Value: C_Intake_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 102
+        Value: C_Intake_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 103
+        Value: C_Intake_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 104
+        Value: C_Intake_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 105
+        Value: C_Intake_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 106
+        Value: C_Intake_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 107
+        Value: C_Intake_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 108
+        Value: C_Carefree_Face
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 109
+        Value: C_Blink_Eyes_Golden
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 110
+        Value: C_Country_Tail_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 111
+        Value: C_Country_Tail_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 112
+        Value: C_Country_Tail_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 113
+        Value: C_Country_Tail_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 114
+        Value: C_Country_Tail_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 115
+        Value: C_Country_Tail_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 116
+        Value: C_Country_Tail_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 117
+        Value: C_Country_Tail_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 118
+        Value: C_Bun_Twin_Tail_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 119
+        Value: C_Bun_Twin_Tail_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 120
+        Value: C_Bun_Twin_Tail_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 121
+        Value: C_Bun_Twin_Tail_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 122
+        Value: C_Bun_Twin_Tail_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 123
+        Value: C_Bun_Twin_Tail_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 124
+        Value: C_Bun_Twin_Tail_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 125
+        Value: C_Bun_Twin_Tail_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 126
+        Value: C_RK_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 127
+        Value: C_RK_Hair_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 128
+        Value: C_RK_Hair_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 129
+        Value: C_RK_Hair_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 130
+        Value: C_RK_Hair_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 131
+        Value: C_RK_Hair_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 132
+        Value: C_RK_Hair_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 133
+        Value: C_Elegant_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 134
+        Value: C_L_Knitting_Low_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 135
+        Value: C_Blink_Eyes_Sakura
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 136
+        Value: C_Fluffy_Semi_Long_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 137
+        Value: c_Sweet_Corone
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 138
+        Value: C_Hair_Of_The_Strong_R
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 139
+        Value: C_Signon_Princ_Wave_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 140
+        Value: C_Signon_Princ_Wave_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 141
+        Value: C_Signon_Princ_Wave_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 142
+        Value: C_Signon_Princ_Wave_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 143
+        Value: C_Signon_Princ_Wave_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 144
+        Value: C_Signon_Princ_Wave_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 145
+        Value: C_Signon_Princ_Wave_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 146
+        Value: C_Signon_Princ_Wave_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 147
+        Value: C_Airy_Two_Side_Up_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 148
+        Value: C_Airy_Two_Side_Up_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 149
+        Value: C_Blink_Eyes_Cocktai_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 150
+        Value: C_Halloween_Cat_Short
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 151
+        Value: C_Rabbit_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 152
+        Value: C_Medium_Wave_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 153
+        Value: C_Smiling_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 154
+        Value: C_Fluffy_Semi_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 155
+        Value: C_Kururinpa_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 156
+        Value: C_Fairy_Long_BDK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 157
+        Value: C_Geisha_Make
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 158
+        Value: C_Volume_Low_Twin_WHK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 159
+        Value: C_Medium_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 160
+        Value: C_Gemini_RedEyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 161
+        Value: C_Volume_Low_TwinK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 162
+        Value: C_Straight_Long_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 163
+        Value: C_Lolita_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 164
+        Value: C_Blinking_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 165
+        Value: C_Cowlick_PP_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 166
+        Value: C_Cowlick_OM_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 167
+        Value: C_Cowlick_WH_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 168
+        Value: C_Cowlick_BL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 169
+        Value: C_Cowlick_GN_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 170
+        Value: C_Cowlick_YL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 171
+        Value: C_Cowlick_RD_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 172
+        Value: C_Cowlick_BU_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 173
+        Value: C_Straightpony_PP_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 174
+        Value: C_Straightpony_OM_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 175
+        Value: C_Straightpony_WH_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 176
+        Value: C_Straightpony_BL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 177
+        Value: C_Straightpony_GN_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 178
+        Value: C_Straightpony_YL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 179
+        Value: C_Straightpony_RD_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 180
+        Value: C_Straightpony_BU_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 181
+        Value: C_Long_Pony_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 182
+        Value: C_Long_Pony_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 183
+        Value: C_Long_Pony_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 184
+        Value: C_Long_Pony_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 185
+        Value: C_Long_Pony_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 186
+        Value: C_Long_Pony_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 187
+        Value: C_Long_Pony_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 188
+        Value: C_Long_Pony_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 189
+        Value: C_Roll_Twin_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 190
+        Value: C_Roll_Twin_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 191
+        Value: C_Roll_Twin_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 192
+        Value: C_Roll_Twin_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 193
+        Value: C_Roll_Twin_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 194
+        Value: C_Roll_Twin_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 195
+        Value: C_Roll_Twin_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 196
+        Value: C_Roll_Twin_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 197
+        Value: C_Cat_Eye
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 198
+        Value: C_Devoted_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 199
+        Value: C_Moon_Eyepatch
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 200
+        Value: C_Gemini_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
   - Look: Head_Mid
     Options:
       - Index: 1
         Value: One_Eyed_Glass
         CostsHuman:
             Price: 10000
-        CostsDoram:
-            Price: 10000
-      - Index: 2
-        Value: Sunglasses
-        CostsHuman:
-            Price: 5000
-        CostsDoram:
-            Price: 5000
-      - Index: 3
-        Value: Luxury_Sunglasses
-        CostsHuman:
-            Price: 24000
-        CostsDoram:
-            Price: 24000
-      - Index: 4
-        Value: Spinning_Eyes
-        CostsHuman:
-            Price: 20000
-        CostsDoram:
-            Price: 20000
-      - Index: 5
-        Value: Diver's_Goggles
-        CostsHuman:
-            Price: 3500
-        CostsDoram:
-            Price: 3500
-      - Index: 6
-        Value: Glasses
-        CostsHuman:
-            Price: 4000
-        CostsDoram:
-            Price: 4000
-      - Index: 7
-        Value: Eye_Bandage
-        CostsHuman:
-            Price: 1000
-        CostsDoram:
-            Price: 1000
   - Look: Head_Bottom
     Options:
       - Index: 1
         Value: Granpa_Beard
         CostsHuman:
-            Price: 5000
-        CostsDoram:
-            Price: 5000
+            Price: 10000
   - Look: Body2
     Options:
       - Index: 1
@@ -402,13 +5722,13 @@ Body:
       - Index: 2
         Value: Rune_Knight_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Dragon_Knight: True
       - Index: 3
         Value: Rune_Knight_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Dragon_Knight: True
       - Index: 4
@@ -418,13 +5738,13 @@ Body:
       - Index: 5
         Value: Mechanic_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Meister: True
       - Index: 6
         Value: Mechanic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Meister: True
       - Index: 7
@@ -434,13 +5754,13 @@ Body:
       - Index: 8
         Value: Guillotine_Cross_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shadow_Cross: True
       - Index: 9
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shadow_Cross: True
       - Index: 10
@@ -450,13 +5770,13 @@ Body:
       - Index: 11
         Value: Warlock_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Arch_Mage: True
       - Index: 12
         Value: Warlock_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Arch_Mage: True
       - Index: 13
@@ -466,13 +5786,13 @@ Body:
       - Index: 14
         Value: Arch_Bishop_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Cardinal: True
       - Index: 15
         Value: Archbishop_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Cardinal: True
       - Index: 16
@@ -482,13 +5802,13 @@ Body:
       - Index: 17
         Value: Ranger_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Windhawk: True
       - Index: 18
         Value: Ranger_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Windhawk: True
       - Index: 19
@@ -498,13 +5818,13 @@ Body:
       - Index: 20
         Value: Royal_Guard_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Imperial_Guard: True
       - Index: 21
         Value: Royal_Guard_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Imperial_Guard: True
       - Index: 22
@@ -514,13 +5834,13 @@ Body:
       - Index: 23
         Value: Genetic_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Biolo: True
       - Index: 24
         Value: Genetic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Biolo: True
       - Index: 25
@@ -530,13 +5850,13 @@ Body:
       - Index: 26
         Value: Shadow_Chaser_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Abyss_Chaser: True
       - Index: 27
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Abyss_Chaser: True
       - Index: 28
@@ -546,13 +5866,13 @@ Body:
       - Index: 29
         Value: Sorcerer_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Elemental_Master: True
       - Index: 30
         Value: Sorcerer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Elemental_Master: True
       - Index: 31
@@ -562,13 +5882,13 @@ Body:
       - Index: 32
         Value: Sura_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Inquisitor: True
       - Index: 33
         Value: Sura_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Inquisitor: True
       - Index: 34
@@ -578,13 +5898,13 @@ Body:
       - Index: 35
         Value: Minstrel_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Troubadour: True
       - Index: 36
         Value: Minstrel_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Troubadour: True
       - Index: 37
@@ -594,13 +5914,13 @@ Body:
       - Index: 38
         Value: Wanderer_T
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Trouvere: True
       - Index: 39
         Value: Wanderer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Trouvere: True
       - Index: 40
@@ -610,7 +5930,7 @@ Body:
       - Index: 41
         Value: Rune_Knight_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Rune_Knight_T: True
       - Index: 42
@@ -620,7 +5940,7 @@ Body:
       - Index: 43
         Value: Rune_Knight_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Rune_Knight: True
       - Index: 44
@@ -630,7 +5950,7 @@ Body:
       - Index: 45
         Value: Rune_Knight_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Rune_Knight: True
       - Index: 46
@@ -640,7 +5960,7 @@ Body:
       - Index: 47
         Value: Mechanic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Mechanic_T: True
       - Index: 48
@@ -650,7 +5970,7 @@ Body:
       - Index: 49
         Value: Mechanic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Mechanic: True
       - Index: 50
@@ -660,7 +5980,7 @@ Body:
       - Index: 51
         Value: Mechanic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Mechanic: True
       - Index: 52
@@ -670,7 +5990,7 @@ Body:
       - Index: 53
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Guillotine_Cross_T: True
       - Index: 54
@@ -680,7 +6000,7 @@ Body:
       - Index: 55
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Guillotine_Cross: True
       - Index: 56
@@ -690,7 +6010,7 @@ Body:
       - Index: 57
         Value: Guillotine_Cross_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Guillotine_Cross: True
       - Index: 58
@@ -700,7 +6020,7 @@ Body:
       - Index: 59
         Value: Warlock_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Warlock_T: True
       - Index: 60
@@ -710,7 +6030,7 @@ Body:
       - Index: 61
         Value: Warlock_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Warlock: True
       - Index: 62
@@ -720,7 +6040,7 @@ Body:
       - Index: 63
         Value: Warlock_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Warlock: True
       - Index: 64
@@ -730,7 +6050,7 @@ Body:
       - Index: 65
         Value: Archbishop_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Arch_Bishop_T: True
       - Index: 66
@@ -740,7 +6060,7 @@ Body:
       - Index: 67
         Value: Archbishop_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Arch_Bishop: True
       - Index: 68
@@ -750,7 +6070,7 @@ Body:
       - Index: 69
         Value: Archbishop_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Arch_Bishop: True
       - Index: 70
@@ -760,7 +6080,7 @@ Body:
       - Index: 71
         Value: Ranger_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Ranger_T: True
       - Index: 72
@@ -770,7 +6090,7 @@ Body:
       - Index: 73
         Value: Ranger_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Ranger: True
       - Index: 74
@@ -780,7 +6100,7 @@ Body:
       - Index: 75
         Value: Ranger_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Ranger: True
       - Index: 76
@@ -790,7 +6110,7 @@ Body:
       - Index: 77
         Value: Royal_Guard_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Royal_Guard_T: True
       - Index: 78
@@ -800,7 +6120,7 @@ Body:
       - Index: 79
         Value: Royal_Guard_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Royal_Guard: True
       - Index: 80
@@ -810,7 +6130,7 @@ Body:
       - Index: 81
         Value: Royal_Guard_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Royal_Guard: True
       - Index: 82
@@ -820,7 +6140,7 @@ Body:
       - Index: 83
         Value: Genetic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Genetic_T: True
       - Index: 84
@@ -830,7 +6150,7 @@ Body:
       - Index: 85
         Value: Genetic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Genetic: True
       - Index: 86
@@ -840,7 +6160,7 @@ Body:
       - Index: 87
         Value: Genetic_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Genetic: True
       - Index: 88
@@ -850,7 +6170,7 @@ Body:
       - Index: 89
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shadow_Chaser_T: True
       - Index: 90
@@ -860,7 +6180,7 @@ Body:
       - Index: 91
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shadow_Chaser: True
       - Index: 92
@@ -870,7 +6190,7 @@ Body:
       - Index: 93
         Value: Shadow_Chaser_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Shadow_Chaser: True
       - Index: 94
@@ -880,7 +6200,7 @@ Body:
       - Index: 95
         Value: Sorcerer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Sorcerer_T: True
       - Index: 96
@@ -890,7 +6210,7 @@ Body:
       - Index: 97
         Value: Sorcerer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Sorcerer: True
       - Index: 98
@@ -900,7 +6220,7 @@ Body:
       - Index: 99
         Value: Sorcerer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Sorcerer: True
       - Index: 100
@@ -910,7 +6230,7 @@ Body:
       - Index: 101
         Value: Sura_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Sura_T: True
       - Index: 102
@@ -920,7 +6240,7 @@ Body:
       - Index: 103
         Value: Sura_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Sura: True
       - Index: 104
@@ -930,7 +6250,7 @@ Body:
       - Index: 105
         Value: Sura_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Sura: True
       - Index: 106
@@ -940,7 +6260,7 @@ Body:
       - Index: 107
         Value: Minstrel_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Minstrel_T: True
       - Index: 108
@@ -950,7 +6270,7 @@ Body:
       - Index: 109
         Value: Minstrel_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Minstrel: True
       - Index: 110
@@ -960,7 +6280,7 @@ Body:
       - Index: 111
         Value: Minstrel_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Minstrel: True
       - Index: 112
@@ -970,7 +6290,7 @@ Body:
       - Index: 113
         Value: Wanderer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Wanderer_T: True
       - Index: 114
@@ -980,7 +6300,7 @@ Body:
       - Index: 115
         Value: Wanderer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Wanderer: True
       - Index: 116
@@ -990,7 +6310,7 @@ Body:
       - Index: 117
         Value: Wanderer_2nd
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Baby_Wanderer: True
       - Index: 118
@@ -1000,7 +6320,7 @@ Body:
       - Index: 119
         Value: Star_Emperor
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Sky_Emperor: True
       - Index: 120
@@ -1010,7 +6330,7 @@ Body:
       - Index: 121
         Value: Soul_Reaper
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Soul_Ascetic: True
       - Index: 122
@@ -1020,7 +6340,7 @@ Body:
       - Index: 123
         Value: Kagerou
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shinkiro: True
       - Index: 124
@@ -1030,7 +6350,7 @@ Body:
       - Index: 125
         Value: Oboro
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Shiranui: True
       - Index: 126
@@ -1040,7 +6360,7 @@ Body:
       - Index: 127
         Value: Rebellion
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Night_Watch: True
       - Index: 128
@@ -1050,7 +6370,7 @@ Body:
       - Index: 129
         Value: Super_Novice_E
         CostsHuman:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Hyper_Novice: True
       - Index: 130
@@ -1060,6 +6380,6 @@ Body:
       - Index: 131
         Value: Summoner
         CostsDoram:
-            Price: 10000
+            RequiredItem: Costume_Ticket
         RequiredJobs:
             Spirit_Handler: True
