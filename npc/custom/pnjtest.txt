@@ -1,4 +1,119 @@
-// Test NPC - Cashshop BMP collection check
-// Spawn: Prontera 159 181
+prontera,170,180,1	script	Super Stylist#super_stylist	122,{
+	doevent "super_stylist_main::OnTalk";
+}
 
-prontera,159,181,4	cashshop	Test Shop	100,5013:1
+
+-	script	super_stylist_main	-1,{
+	OnTalk:
+		.@eac = eaclass();
+		.@gm_level = getgmlevel();
+	cutin "prm_1",2;
+	mes "^FF0000[ Super Stylist - Introduction ]^000000";
+	mes "Hi "+strcharinfo(0)+", I'm [your server]'s super stylist.";
+	mes "I can change your character appearance ";
+	switch (select(
+		"Open Dress Room",
+		"Cancel"
+	)) {
+		case 1:
+			next;
+			opendressroom();
+
+			Lmain:
+				mes "^FF0000[ Super Stylist - Dress Room ]^000000";
+				mes "Ok, use the dress room to pick a style";
+				switch (select(
+					"Change Hairstyle",
+					"Change Hairdye",
+					"Change Cloth Color",
+					"Change Bodystyle"
+				)) {
+					case 1:
+						set .@hairstylemin,getBattleFlag("min_hair_style");
+						if (.@eac != EAJL_SUMMONER) {
+						set .@hairstylemaxf,97;
+						set .@hairstylemaxm,82;
+						} else {
+							set .@hairstylemaxf,6;
+							set .@hairstylemaxm,6;
+						}
+						next;
+						mes "^FF0000[ Super Stylist - Hairstyle ]^000000";
+						mes "Insert a hairstyle number";
+						if (Sex) {
+							mes "Hairstyles: " +.@hairstylemin+ " to " +.@hairstylemaxm;
+						} else {
+							mes "Hairstyles: " +.@hairstylemin+ " to " +.@hairstylemaxf;
+						}
+						input .@hairstyle;
+						if (Sex) {
+							if (.@hairstyle < .@hairstylemin || .@hairstyle > .@hairstylemaxm) { 
+							set .@hairstyle,0; 
+							}
+						} else {
+							if (.@hairstyle < .@hairstylemin || .@hairstyle > .@hairstylemaxf) { 
+							set .@hairstyle,0; 
+							}
+						}
+						setlook LOOK_HAIR,.@hairstyle;
+						next;
+						break;
+					case 2:
+						next;
+						set .@hairdyemin,getBattleFlag("min_hair_color");
+						set .@hairdyemax,getBattleFlag("max_hair_color");
+						mes "^FF0000[ Super Stylist - Hairdye ]^000000";
+						mes "Insert a hairdye number";
+						mes "Hairdyes: " +.@hairdyemin+ " to " +.@hairdyemax;
+						input .@hairdye;
+						if (.@hairdye < .@hairdyemin || .@hairdye > .@hairdyemax) { 
+						set .@hairdye,0; 
+						}
+						setlook LOOK_HAIR_COLOR,.@hairdye;
+						next;
+						break;
+					case 3:
+						next;
+						set .@clothcolormin,getBattleFlag("min_cloth_color");
+						set .@clothcolormax,getBattleFlag("max_cloth_color");
+						mes "^FF0000[ Super Stylist - Cloth Color ]^000000";
+						mes "Insert a cloth color number";
+						mes "Cloth Colors: " +.@clothcolormin+ " to " +.@clothcolormax;
+						input .@clothcolor;
+						if (.@clothcolor < .@clothcolormin || .@clothcolor > .@clothcolormax) { 
+						set .@clothcolor,0; 
+						}
+						setlook LOOK_CLOTHES_COLOR,.@clothcolor;
+						next;
+						break;
+					case 4:
+						next;
+						set .@blacklist,roclass(.@eac&EAJ_THIRDMASK) == 4054 || 
+										roclass(.@eac&EAJ_THIRDMASK) == 4067 || 
+										roclass(.@eac&EAJ_THIRDMASK) == 4070 || 
+										roclass(.@eac&EAJ_THIRDMASK) == 4072;
+						if (.@eac&EAJ_THIRD && !.@blacklist) {
+							mes "^FF0000[ Super Stylist - Bodystyle ]^000000";
+							mes "Insert a bodystyle number";
+							mes "Bodystyles: 0 to 1";
+							input .@bodystyle;
+							if (.@bodystyle < 0 || .@bodystyle > 1) {
+								set .@bodystyle,0;
+							}
+							setlook LOOK_BODY2,.@bodystyle;
+							next;
+							break;
+						} else {
+							mes "This service isn't avaible for " +jobname(roclass(.@eac));
+							next;
+							break;
+						}
+				}
+				goto Lmain;
+		case 2:
+			break;
+	}
+	cutin "",255;
+	close2;
+	end;
+}

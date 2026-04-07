@@ -47,7 +47,8 @@
 //  Permanent   = costumes head TOP, nameid source < 20000
 //  Scrolls     = TOUS les items avec BMP manquant (pommes) - priorité absolue
 //  Consumables = costume garment (wings, capes...)
-//  Other       = costumes multi-slots (top+mid, top+low, top+mid+low, etc.)
+//  Other       = coiffures/accessoires coiffure (liste manuelle)
+//  Consumables = garments (wings/capes) + hateffects (view=0)
 //
 //  Règles de tri :
 //  - classify_item reçoit le SOURCE item (original non-costume) pour
@@ -286,6 +287,219 @@ static std::shared_ptr<item_data> find_costume_equivalent(
 }
 
 // -------------------------------------------------------------
+//  COIFFURES (liste des item IDs costumes -> onglet Other)
+//
+//  Ces items sont identifiés manuellement comme coiffures/
+//  accessoires de coiffure et sont placés dans Other.
+// -------------------------------------------------------------
+static bool is_hairstyle_item(t_itemid nameid)
+{
+	static const std::unordered_set<t_itemid> hairstyles = {
+		19158,
+		19289,
+		19787,
+		19912,
+		31071,
+		31072,
+		31073,
+		31074,
+		31075,
+		31076,
+		31077,
+		31078,
+		31079,
+		31080,
+		31081,
+		31082,
+		31083,
+		31084,
+		31085,
+		31086,
+		31265,
+		31266,
+		31267,
+		31268,
+		31269,
+		31270,
+		31271,
+		31272,
+		31273,
+		31274,
+		31275,
+		31276,
+		31277,
+		31278,
+		31279,
+		31280,
+		31301,
+		31450,
+		31474,
+		31494,
+		31540,
+		31599,
+		31605,
+		31615,
+		31681,
+		31684,
+		31685,
+		31699,
+		31717,
+		31817,
+		31833,
+		31847,
+		31856,
+		31857,
+		31858,
+		31859,
+		31860,
+		31861,
+		31862,
+		31863,
+		31864,
+		31865,
+		31900,
+		31915,
+		31922,
+		31934,
+		31938,
+		31944,
+		31959,
+		31960,
+		31961,
+		31963,
+		31964,
+		31965,
+		31966,
+		400205,
+		400206,
+		400207,
+		400208,
+		400209,
+		400210,
+		400211,
+		400212,
+		410030,
+		410031,
+		410032,
+		410033,
+		410034,
+		410035,
+		410036,
+		410037,
+		410049,
+		410062,
+		410111,
+		410112,
+		410113,
+		410114,
+		410115,
+		410116,
+		410117,
+		410118,
+		410170,
+		410278,
+		410297,
+		410353,
+		410371,
+		410384,
+		410430,
+		410456,
+		410457,
+		420025,
+		420034,
+		420035,
+		420048,
+		420050,
+		420079,
+		420082,
+		420086,
+		420091,
+		420092,
+		420107,
+		420111,
+		420113,
+		420114,
+		420115,
+		420116,
+		420117,
+		420118,
+		420119,
+		420120,
+		420133,
+		420150,
+		420161,
+		420197,
+		420207,
+		420221,
+		420224,
+		420233,
+		420255,
+		420273,
+		420274,
+		420275,
+		420276,
+		420277,
+		420278,
+		420279,
+		420280,
+		420281,
+		420282,
+		420283,
+		420284,
+		420285,
+		420286,
+		420287,
+		420288,
+		420289,
+		420290,
+		420291,
+		420292,
+		420293,
+		420294,
+		420295,
+		420296,
+		420297,
+		420298,
+		420299,
+		420300,
+		420321,
+		420325,
+		420341,
+		420353,
+		420360,
+		420376,
+		420393,
+		420394,
+		420395,
+		420396,
+		420397,
+		420398,
+		420399,
+		420400,
+		420401,
+		420402,
+		420403,
+		420404,
+		420405,
+		420406,
+		420407,
+		420408,
+		420409,
+		420410,
+		420411,
+		420412,
+		420426,
+		420448,
+		420500,
+		420514,
+		420515,
+		420524,
+		420525
+	};
+	return hairstyles.count(nameid) > 0;
+}
+
+// -------------------------------------------------------------
 //  CATEGORISATION
 //
 //  Reçoit le SOURCE item (original) pour le tri.
@@ -316,8 +530,12 @@ static CashCategory classify_item(const std::shared_ptr<item_data>& source_item,
 	if (slot_count > 1)
 		return CAT_PERMANENT;
 
-	// Hateffect (view=0) -> Other
+	// Hateffect (view=0) -> Consumables (fusionné avec garments)
 	if (look == 0)
+		return CAT_CONSUMABLES;
+
+	// Coiffures identifiées manuellement -> Other
+	if (is_hairstyle_item(source_item->nameid))
 		return CAT_OTHER;
 
 	// Mid seul -> Limited
@@ -336,7 +554,7 @@ static CashCategory classify_item(const std::shared_ptr<item_data>& source_item,
 		return CAT_HOT;
 	}
 
-	return CAT_OTHER;
+	return CAT_CONSUMABLES;
 }
 
 // -------------------------------------------------------------
