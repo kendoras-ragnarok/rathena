@@ -1,0 +1,4 @@
+// Test NPC - Cashshop BMP collection check
+// Spawn: Prontera 159 181
+
+prontera,159,181,4	cashshop	Test Shop	100,5013:1

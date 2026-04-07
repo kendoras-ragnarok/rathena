@@ -1,0 +1,10 @@
+Header:
+  Type: ITEM_CASH_DB
+  Version: 1
+Body:
+- Tab: New
+  Items:
+  - Item: Toothless Head
+    Price: 1
+  - Item: Cool Hat
+    Price: 1

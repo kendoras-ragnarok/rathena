@@ -55,7 +55,7 @@
 
 using namespace rathena;
 using namespace rathena::server_map;
-
+void generate_item_cash_yaml();
 std::string default_codepage = "";
 
 int32 map_server_port = 3306;
@@ -5426,6 +5426,7 @@ bool MapServer::initialize( int32 argc, char *argv[] ){
 	do_init_script();
 	do_init_itemdb();
 	do_init_channel();
+	generate_item_cash_yaml(); 
 	do_init_cashshop();
 	do_init_skill();
 	do_init_mob();

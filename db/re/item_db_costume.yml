@@ -1,0 +1,2941 @@
+# Auto-generated costume items
+# Generated from item_db_equip.yml - unique appearances only
+
+Header:
+  Type: ITEM_DB
+  Version: 3
+
+Body:
+
+  - Id: 491000
+    AegisName: C_Weird_Moustache
+    Name: Costume Moustache
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 22
+
+  - Id: 491001
+    AegisName: C_Beard
+    Name: Costume Beard
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 24
+
+  - Id: 491002
+    AegisName: C_Pirate_Bandana_G
+    Name: Costume Pirate Bandana
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 74
+
+  - Id: 491003
+    AegisName: C_Horn_Of_Lord_Kaho
+    Name: Costume Lord Kaho's Horn
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 99
+
+  - Id: 491004
+    AegisName: C_Devil's_Wing
+    Name: Costume Evil Wing Ears
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 129
+
+  - Id: 491005
+    AegisName: C_Kitty_Bell
+    Name: Costume Pussy Cat Bell
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 135
+
+  - Id: 491006
+    AegisName: C_Popcorn_Hair_G
+    Name: Costume Assassin Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 180
+
+  - Id: 491007
+    AegisName: C_Cowboy_Hat_G
+    Name: Costume Cowboy Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 159
+
+  - Id: 491008
+    AegisName: C_Blue_Coif_
+    Name: Costume Coif
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 177
+
+  - Id: 491009
+    AegisName: C_Orc_Hero_Helm_
+    Name: Costume Helmet of Orc Hero
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 179
+
+  - Id: 491010
+    AegisName: C_Lion_Mask_G
+    Name: Costume Lion Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 202
+
+  - Id: 491011
+    AegisName: C_Chinese_Crown_G
+    Name: Costume Chinese Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 221
+
+  - Id: 491012
+    AegisName: C_Wreath
+    Name: Costume Emperor's Laurel Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 261
+
+  - Id: 491013
+    AegisName: C_Rideword_Hat_G
+    Name: Costume Rideword Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 262
+
+  - Id: 491014
+    AegisName: C_Elven_Blindfold
+    Name: Costume Elven Blindfold
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 288
+
+  - Id: 491015
+    AegisName: C_Elven_Sunglasses
+    Name: Costume Elven Sunglasses
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 289
+
+  - Id: 491016
+    AegisName: C_Angelic_Helm
+    Name: Costume Angelic Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 290
+
+  - Id: 491017
+    AegisName: C_Satanic_Helm
+    Name: Costume Satanic Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 291
+
+  - Id: 491018
+    AegisName: C_Robotic_Blindfold
+    Name: Costume Robotic Blindfold
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 292
+
+  - Id: 491019
+    AegisName: C_Human_Blindfold
+    Name: Costume Human Blindfold
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 293
+
+  - Id: 491020
+    AegisName: C_Robotic_Ears
+    Name: Costume Robotic Ears
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 294
+
+  - Id: 491021
+    AegisName: C_Round_Ears
+    Name: Costume Round Ears
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 295
+
+  - Id: 491022
+    AegisName: C_Aussie_Flag_Hat
+    Name: Costume Australian Flag Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 304
+
+  - Id: 491023
+    AegisName: C_Happy_Wig_G
+    Name: Costume Happy Wig
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 305
+
+  - Id: 491024
+    AegisName: C_Shiny_Wig_G
+    Name: Costume Shiny Wig
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 306
+
+  - Id: 491025
+    AegisName: C_Fantastic_Wig_G
+    Name: Costume Fantastic Wig
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 308
+
+  - Id: 491026
+    AegisName: C_Russian_Ribbon
+    Name: Costume Victory Hairband
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 323
+
+  - Id: 491027
+    AegisName: C_Brazilian_Flag_Hat
+    Name: Costume Brazil National Flag Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 330
+
+  - Id: 491028
+    AegisName: C_Mahican_G
+    Name: Costume Wool Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 331
+
+  - Id: 491029
+    AegisName: C_Poring_Party_Hat
+    Name: Costume Poring Party Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 340
+
+  - Id: 491030
+    AegisName: C_Muslim_Hat_M
+    Name: Costume Muslim Hat M
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 362
+
+  - Id: 491031
+    AegisName: C_Muslim_Hat_F
+    Name: Costume Selendang
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 363
+
+  - Id: 491032
+    AegisName: C_Darkness_Helm_G
+    Name: Costume Dark Randgris Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 379
+
+  - Id: 491033
+    AegisName: C_Louyang_Cap
+    Name: Costume Luoyang NewYear Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 396
+
+  - Id: 491034
+    AegisName: C_Fox_Hat_G
+    Name: Costume Fox Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 403
+
+  - Id: 491035
+    AegisName: C_Fanta_Orange_Can
+    Name: Costume Fanta Orange Can Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 425
+
+  - Id: 491036
+    AegisName: C_Fanta_Grape_Can
+    Name: Costume Fanta Grape Can Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 426
+
+  - Id: 491037
+    AegisName: C_Bread_Bag1
+    Name: Costume RWC Anniversary Bread Envelope
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 429
+
+  - Id: 491038
+    AegisName: C_Brazil_Baseball_Cap
+    Name: Costume bRO 4th Anniversary Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 433
+
+  - Id: 491039
+    AegisName: C_Cola_Can
+    Name: Costume Cola Can
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 435
+
+  - Id: 491040
+    AegisName: C_Coke_Hat
+    Name: Costume Red Minstrel Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 436
+
+  - Id: 491041
+    AegisName: C_Candy_Cane_In_The_Mouth
+    Name: Costume Candy Cane In Mouth
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 446
+
+  - Id: 491042
+    AegisName: C_Adv_Dragon_Skull
+    Name: Costume Evolved Dragon Skull Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 457
+
+  - Id: 491043
+    AegisName: C_Hairband_Of_Grandpeco_G
+    Name: Costume Grand Peco Hairband
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 473
+
+  - Id: 491044
+    AegisName: C_Bro_Flag
+    Name: Costume Brazilian Flag Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 474
+
+  - Id: 491045
+    AegisName: C_Dark_Knight_Mask_G
+    Name: Costume Dark Knight Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 479
+
+  - Id: 491046
+    AegisName: C_Anubis_Helm
+    Name: Costume Anubis Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 485
+
+  - Id: 491047
+    AegisName: C_China_Wedding_Veil
+    Name: Costume Wedding Weil
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 489
+
+  - Id: 491048
+    AegisName: C_Samambaia_G
+    Name: Costume Samambaia
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 508
+
+  - Id: 491049
+    AegisName: C_Aquarius_Crown
+    Name: Costume Aquarius Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 510
+
+  - Id: 491050
+    AegisName: C_Pisces_Diadem
+    Name: Costume Pisces Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 511
+
+  - Id: 491051
+    AegisName: C_Fanta_Zero_Lemon_Hat
+    Name: Costume Fanta Zero Lemon Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 516
+
+  - Id: 491052
+    AegisName: C_Sakura_Mist_Hat
+    Name: Costume Sakura Mist Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 517
+
+  - Id: 491053
+    AegisName: C_Sakura_Milk_Tea_Hat
+    Name: Costume Sakura Milk Tea Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 518
+
+  - Id: 491054
+    AegisName: C_First_Leaf_Tea_Hat
+    Name: Costume Flower Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 519
+
+  - Id: 491055
+    AegisName: C_Aries_Crown
+    Name: Costume Aries Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 532
+
+  - Id: 491056
+    AegisName: C_Taurus_Diadem
+    Name: Costume Taurus Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 535
+
+  - Id: 491057
+    AegisName: C_Fur_Seal_Hat
+    Name: Costume Seal Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 540
+
+  - Id: 491058
+    AegisName: C_Saci_Hat
+    Name: Costume Luxury Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 542
+
+  - Id: 491059
+    AegisName: C_Piece_Of_White_Cloth_E
+    Name: Costume Piece Of White Cloth
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 543
+
+  - Id: 491060
+    AegisName: C_Crown_Of_Deceit_G
+    Name: Costume Crown of Deceit
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 544
+
+  - Id: 491061
+    AegisName: C_Rabbit_Bonnet
+    Name: Costume Rabbit Bonnet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 549
+
+  - Id: 491062
+    AegisName: C_Gemini_Diadem
+    Name: Costume Gemini Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 550
+
+  - Id: 491063
+    AegisName: C_Rasta_Wig
+    Name: Costume Rasta Wig
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 552
+
+  - Id: 491064
+    AegisName: C_Cancer_Crown
+    Name: Costume Cancer Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 561
+
+  - Id: 491065
+    AegisName: C_Leo_Crown
+    Name: Costume Leo Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 565
+
+  - Id: 491066
+    AegisName: C_Sigrun's_Wing
+    Name: Costume Sigrun's Wings
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 568
+
+  - Id: 491067
+    AegisName: C_Virgo_Diadem
+    Name: Costume Virgo Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 574
+
+  - Id: 491068
+    AegisName: C_Campume_Hat
+    Name: Costume Champune Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 580
+
+  - Id: 491069
+    AegisName: C_Turtle_Hat
+    Name: Costume Turtle Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 585
+
+  - Id: 491070
+    AegisName: C_Libra_Diadem
+    Name: Costume Libra Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 594
+
+  - Id: 491071
+    AegisName: C_Golden_Crown
+    Name: Costume Golden Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 597
+
+  - Id: 491072
+    AegisName: C_Scorpio_Crown
+    Name: Costume Scorpio Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 605
+
+  - Id: 491073
+    AegisName: C_2009Love_Daddy
+    Name: Costume 2009 Love Dad
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 611
+
+  - Id: 491074
+    AegisName: C_Queen_Ant_Diadem
+    Name: Costume Queen Ant Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 612
+
+  - Id: 491075
+    AegisName: C_No_Fear_P_Headgear
+    Name: Costume No Fear P Headgear
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 614
+
+  - Id: 491076
+    AegisName: C_Capricon_Diadem
+    Name: Costume Capricorn Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 622
+
+  - Id: 491077
+    AegisName: C_Tenkaippin_Ramen
+    Name: Costume Tenkaippin Ramen
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 668
+
+  - Id: 491078
+    AegisName: C_Carnival_Hat_G
+    Name: Costume Carnival Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 505
+
+  - Id: 491079
+    AegisName: C_Gold_Tulip_Hairpin
+    Name: Costume Gold Tulip Hairpin
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 499
+
+  - Id: 491080
+    AegisName: C_Buzzy_Ball_Board
+    Name: Costume Buzzy Ball Board
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 641
+
+  - Id: 491081
+    AegisName: C_Fools_Day_Helmet
+    Name: Costume Fools Day Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 647
+
+  - Id: 491082
+    AegisName: C_Passion_FB_Hat
+    Name: Costume Worldcup Hat of Passion
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 671
+
+  - Id: 491083
+    AegisName: C_Cool_FB_Hat
+    Name: Costume Worldcup Hat of Fight
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 672
+
+  - Id: 491084
+    AegisName: C_Victory_FB_Hat
+    Name: Costume Worldcup Hat of Victory
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 673
+
+  - Id: 491085
+    AegisName: C_Glory_FB_Hat
+    Name: Costume Worldcup Hat of Honor
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 674
+
+  - Id: 491086
+    AegisName: C_RCC2013_1ST_CROWN
+    Name: Costume RCC2013 1st Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1106
+
+  - Id: 491087
+    AegisName: C_RCC2013_2ND_CROWN
+    Name: Costume RCC2013 2nd Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1107
+
+  - Id: 491088
+    AegisName: C_RCC2013_3RD_CROWN
+    Name: Costume RCC2013 3rd Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1108
+
+  - Id: 491089
+    AegisName: C_RCC2013_ANV_Hat
+    Name: Costume RCC2013 Commemorative Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1109
+
+  - Id: 491090
+    AegisName: C_EGGTART_HAT
+    Name: Costume Egg Tart Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1114
+
+  - Id: 491091
+    AegisName: C_Black_Ribbon_
+    Name: Costume Black Ribbon
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1120
+
+  - Id: 491092
+    AegisName: C_Divine_Guard_Hat_
+    Name: Costume Divine Guard Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1121
+
+  - Id: 491093
+    AegisName: C_Harvester_Hat_
+    Name: Costume Harvester Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1123
+
+  - Id: 491094
+    AegisName: C_Hitaikakushi_
+    Name: Costume Deadman Bandana
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1124
+
+  - Id: 491095
+    AegisName: C_Inconspicuous_Hat_
+    Name: Costume Inconspicuous Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1125
+
+  - Id: 491096
+    AegisName: C_Lyrica_Hat_
+    Name: Costume Lyrica Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1126
+
+  - Id: 491097
+    AegisName: C_Oni_Horns_
+    Name: Costume Oni Horns
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1127
+
+  - Id: 491098
+    AegisName: C_Sea_Captain_Hat_
+    Name: Costume Sea Captain Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1128
+
+  - Id: 491099
+    AegisName: C_Wing_Headphone_G
+    Name: Costume Wing Headphone
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1347
+
+  - Id: 491100
+    AegisName: C_Phoenix_Crown_J
+    Name: Costume Procyon Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 840
+
+  - Id: 491101
+    AegisName: C_DRaiden_Sakkat_EXE
+    Name: Costume Dark Raiden's Sakkat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 558
+
+  - Id: 491102
+    AegisName: C_Ermac_Veil_EXE
+    Name: Costume Ermac's Veil (OSM)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 326
+
+  - Id: 491103
+    AegisName: C_KungJin_Headpiece_EXE
+    Name: Costume Kung Jin's Headpiece (OSM)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 335
+
+  - Id: 491104
+    AegisName: C_Vassalage_Necklace_TH
+    Name: Costume Vassalage Necklace
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2018
+
+  - Id: 491105
+    AegisName: C_Shrine_Maiden_Hat_TH
+    Name: Costume Shrine Maiden Ribbon
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 908
+
+  - Id: 491106
+    AegisName: C_Small_Horn_Of_Devil
+    Name: Costume Small Devil Horns
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 562
+
+  - Id: 491107
+    AegisName: C_RWC2010_Indonesia
+    Name: Costume RWC2010 Indonesia
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 678
+
+  - Id: 491108
+    AegisName: C_RTC_Winner_Headgear
+    Name: Costume RTC Winner Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 683
+
+  - Id: 491109
+    AegisName: C_RTC_2nd_Headgear
+    Name: Costume RTC 2nd Winner Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 684
+
+  - Id: 491110
+    AegisName: C_RTC_3rd_Headgear
+    Name: Costume RTC 3rd Winner Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 685
+
+  - Id: 491111
+    AegisName: C_Fancy_Phantom_Mask_G
+    Name: Costume Fancy Phantom Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 710
+
+  - Id: 491112
+    AegisName: C_B_Feather_Beret
+    Name: Costume B Feather Beret
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 731
+
+  - Id: 491113
+    AegisName: C_Korean_Judge_Hat
+    Name: Costume Korean Judge Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 377
+
+  - Id: 491114
+    AegisName: C_9th_Anni_Hat
+    Name: Costume 9th Anni Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 745
+
+  - Id: 491115
+    AegisName: C_Red_Tiger_Mask_G
+    Name: Costume Red Tiger Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 747
+
+  - Id: 491116
+    AegisName: C_Blue_Tiger_Mask
+    Name: Costume Blue Tiger Mask
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 748
+
+  - Id: 491117
+    AegisName: C_Brown_Drooping_Kitty
+    Name: Costume Brown Drooping Kitty
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 750
+
+  - Id: 491118
+    AegisName: C_Cat_Ears_Beret
+    Name: Costume Cat Ear Beret
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 761
+
+  - Id: 491119
+    AegisName: C_Watermelon_Slice
+    Name: Costume Watermelon Bite
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 763
+
+  - Id: 491120
+    AegisName: C_7th_Anni_Hat_B
+    Name: Costume 7th Anni Hat B
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 778
+
+  - Id: 491121
+    AegisName: C_Rocket_Helm1
+    Name: Costume Rocket Helm 1
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 764
+
+  - Id: 491122
+    AegisName: C_Rocket_Helm2
+    Name: Costume Rocket Helm 2
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 765
+
+  - Id: 491123
+    AegisName: C_Rocket_Helm3
+    Name: Costume Rocket Helm 3
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 768
+
+  - Id: 491124
+    AegisName: C_Yellow_Poring_Clip
+    Name: Costume Yellow Poring Hairpin
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 786
+
+  - Id: 491125
+    AegisName: C_Pink_Poring_Clip
+    Name: Costume Pink Poring Hairpin
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 787
+
+  - Id: 491126
+    AegisName: C_Ancient_Admiral_Helm
+    Name: Costume Ancient Admiral Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 660
+
+  - Id: 491127
+    AegisName: C_Scissorhand_Model
+    Name: Costume Scissorhand Model
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 795
+
+  - Id: 491128
+    AegisName: C_Rockhand_Model
+    Name: Costume Rockhand Model
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 796
+
+  - Id: 491129
+    AegisName: C_Paperhand_Model
+    Name: Costume Paperhand Model
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 797
+
+  - Id: 491130
+    AegisName: C_Cow_Hat
+    Name: Costume Cow Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 799
+
+  - Id: 491131
+    AegisName: C_Star_Eyepatch_G
+    Name: Costume Star Eyepatch
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 800
+
+  - Id: 491132
+    AegisName: C_Boitata_Hat
+    Name: Costume Boitata Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 808
+
+  - Id: 491133
+    AegisName: C_Trident_Helmet
+    Name: Costume Trident Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 810
+
+  - Id: 491134
+    AegisName: C_FlipHat
+    Name: Costume Flip Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 862
+
+  - Id: 491135
+    AegisName: C_Helm_Of_Thoth
+    Name: Costume Helm Of Thoth
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 860
+
+  - Id: 491136
+    AegisName: C_Sky_Helm_G
+    Name: Costume Sky Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+      Costume_Head_Mid: true
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 868
+
+  - Id: 491137
+    AegisName: C_MVP_Basketball
+    Name: Costume MVP Basketball
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 871
+
+  - Id: 491138
+    AegisName: C_Hat_Of_Scrat
+    Name: Costume Hat Of Scrat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 896
+
+  - Id: 491139
+    AegisName: C_RWC_Champ_Crown_Red
+    Name: Costume RWC Champ Crown First Place
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 902
+
+  - Id: 491140
+    AegisName: C_RWC_Champ_Crown_Black
+    Name: Costume RWC Champ Crown Third Place
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 904
+
+  - Id: 491141
+    AegisName: C_Idn_Sakkat
+    Name: Costume Indonesian Independence Sakkat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 901
+
+  - Id: 491142
+    AegisName: C_Angel_School_Cap
+    Name: Costume Angel School Cap
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 927
+
+  - Id: 491143
+    AegisName: C_Devil_School_Cap
+    Name: Costume Devil School Cap
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 928
+
+  - Id: 491144
+    AegisName: C_Money_Lost_Spirit
+    Name: Costume Grief for Greed
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 937
+
+  - Id: 491145
+    AegisName: C_2012RMSCNO1
+    Name: Costume 2012 RWC Winners Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 942
+
+  - Id: 491146
+    AegisName: C_2012RMSCNO3
+    Name: Costume 2012 RWC 2nd Runner Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 944
+
+  - Id: 491147
+    AegisName: C_2012RMSCNO4_G
+    Name: Costume 2012 RWC Special Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 945
+
+  - Id: 491148
+    AegisName: C_Angry_Scorpion_Hat
+    Name: Costume Angry Scorpion Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 995
+
+  - Id: 491149
+    AegisName: C_Azure_Diadem
+    Name: Costume Azure Diadem
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 1010
+
+  - Id: 491150
+    AegisName: C_Weisswurst
+    Name: Costume Weisswurst
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1022
+
+  - Id: 491151
+    AegisName: C_Bork
+    Name: Costume Bork
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1043
+
+  - Id: 491152
+    AegisName: C_Fez_Of_Gentle
+    Name: Costume Gentleman Fez
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1042
+
+  - Id: 491153
+    AegisName: C_Elephant_Model_Hat
+    Name: Costume Elephant Model Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1065
+
+  - Id: 491154
+    AegisName: C_Gorilla_Model_Hat
+    Name: Costume Gorilla Model Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1066
+
+  - Id: 491155
+    AegisName: C_Lion_Model_Hat
+    Name: Costume Lion Model Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1067
+
+  - Id: 491156
+    AegisName: C_Rhino_Model_Hat
+    Name: Costume Rhino Model Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1068
+
+  - Id: 491157
+    AegisName: C_Jinn_Marin_Balloon
+    Name: Costume Demon Blue Poring Bubble
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1133
+
+  - Id: 491158
+    AegisName: C_Happy_Balloon_G
+    Name: Costume Happy Balloon
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1183
+
+  - Id: 491159
+    AegisName: C_Floating_Stone_Of_Int_G
+    Name: Costume Floating Stone Of Intelligence
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1230
+
+  - Id: 491160
+    AegisName: C_Fallen_Angel_Blessing_G
+    Name: Costume Fallen Angel's Blessing
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 1250
+
+  - Id: 491161
+    AegisName: C_Parfait_V_Hat
+    Name: Costume Parfaille Vigilante Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1368
+
+  - Id: 491162
+    AegisName: C_Whistle_G
+    Name: Costume Whistle
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1478
+
+  - Id: 491163
+    AegisName: C_Jack_Head_G
+    Name: Costume Pumpkin Head
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+      Costume_Head_Mid: true
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1415
+
+  - Id: 491164
+    AegisName: C_Mobile_BeginnerMark
+    Name: Costume Beginner Mark
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1348
+
+  - Id: 491165
+    AegisName: C_Work_Cap_G
+    Name: Costume Work Cap
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1793
+
+  - Id: 491166
+    AegisName: C_RabbitFamilyBalloon_G
+    Name: Costume Lunatic Family Balloon
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1809
+
+  - Id: 491167
+    AegisName: C_Ribbon_Piamat
+    Name: Costume Ribbon Piamat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 7
+
+  - Id: 491168
+    AegisName: C_2018_RTC_Cape1_TW
+    Name: Costume 2018 RTC Cape1    # !todo check english n
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 29
+
+  - Id: 491169
+    AegisName: C_2018_RTC_Cape2_TW
+    Name: Costume 2018 RTC Cape2    # !todo check english n
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 30
+
+  - Id: 491170
+    AegisName: C_2018_RTC_Cape3_TW
+    Name: Costume 2018 RTC Cape3    # !todo check english n
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 31
+
+  - Id: 491171
+    AegisName: C_Orcsuccessionhelm_TW
+    Name: Costume Heritage Symbol of the Orcs
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 381
+
+  - Id: 491172
+    AegisName: C_Astraea_Helm_TW
+    Name: Costume Asteria's Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 468
+
+  - Id: 491173
+    AegisName: C_Tiger_Glass_BR
+    Name: Costume Tiger Glasses
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2325
+
+  - Id: 491174
+    AegisName: C_711_Headphone_G
+    Name: Costume 7-Eleven Headphones
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 1131
+
+  - Id: 491175
+    AegisName: C_aegis_410349
+    Name: Costume Adventurous Poring
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1877
+
+  - Id: 491176
+    AegisName: C_Moroc_Slave_TW
+    Name: Costume Loyal Servant of the Demon Lord Morroc
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1440
+
+  - Id: 491177
+    AegisName: C_Morcegos_BR
+    Name: Costume Illusionary Bat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2093
+
+  - Id: 491178
+    AegisName: C_Book_Of_Destruction
+    Name: Costume Book of Destruction
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2363
+
+  - Id: 491179
+    AegisName: C_2022RTC_V_Coat4
+    Name: Costume 2022RTC Memorial Victory Coat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 132
+
+  - Id: 491180
+    AegisName: C_Huse_Luk_R_Wing
+    Name: Costume Garuda Wings
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 160
+
+  - Id: 491181
+    AegisName: C_Olympus_Wing_LT
+    Name: Costume Wings of Olympus-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Garment: true
+    ArmorLevel: 1
+    View: 231
+
+  # === Nouveaux costumes (94 views manquants) ===
+  - Id: 491192
+    AegisName: C_Clinging_Doram_1
+    Name: Costume Cuddly Siamese Cat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1594
+
+  - Id: 491198
+    AegisName: C_2017RTCSymbole
+    Name: Costume 2017 RTC Symbols
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1650
+
+  - Id: 491199
+    AegisName: C_IA_Choker
+    Name: Costume IA Choker
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1661
+
+  - Id: 491200
+    AegisName: C_Return_TW_1th_Hat
+    Name: Costume 1st Anniversary Commemorative Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1667
+
+  - Id: 491201
+    AegisName: C_Cat_In_Mouth_J
+    Name: Costume Siam Cat in mouth
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 1689
+
+  - Id: 491202
+    AegisName: C_Gothic_Heart_Wing_TW
+    Name: Costume Fallen Wing Hairpin
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1787
+
+  - Id: 491203
+    AegisName: C_S_Circlet_Of_Time_RK
+    Name: Costume Temporal Circlet (Rune Knight)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 1892
+
+  - Id: 491204
+    AegisName: C_2020RTC_01
+    Name: Costume 2020RTC Gold Naughty Ghost
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2012
+
+  - Id: 491205
+    AegisName: C_2020RTC_02
+    Name: Costume 2020RTC Silver Naughty Ghost
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2013
+
+  - Id: 491206
+    AegisName: C_2020RTC_03
+    Name: Costume 2020RTC Bronze Naughty Ghost
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2014
+
+  - Id: 491207
+    AegisName: C_Thanos_Helm_2
+    Name: Costume Thanos Shooter Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2089
+
+  - Id: 491208
+    AegisName: C_Thanos_Helm2_LT
+    Name: Costume Thanos Shooter Helmet-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2090
+
+  - Id: 491209
+    AegisName: C_Themis_Helm
+    Name: Costume Themis Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2099
+
+  - Id: 491210
+    AegisName: C_Thanos_Helm3_LT
+    Name: Costume Thanos Magic Helmet-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2102
+
+  - Id: 491211
+    AegisName: C_Thanos_Helm_3
+    Name: Costume Thanos Magic Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2103
+
+  - Id: 491212
+    AegisName: C_Thanos_Helm4_LT
+    Name: Costume Thanos Fighter Helmet-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2104
+
+  - Id: 491213
+    AegisName: C_Thanos_Helm_4
+    Name: Costume Thanos Fighter Helmet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2105
+
+  - Id: 491214
+    AegisName: C_2021RTC_Headset_1_TW
+    Name: Costume 2021RTC Champion Gaming Headset
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2157
+
+  - Id: 491215
+    AegisName: C_Viva_Adul_Hat_AB1
+    Name: Costume Helm of Faith (Archbishop)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2158
+
+  - Id: 491216
+    AegisName: C_Viva_Adul_Hat_SC1
+    Name: Costume Helm of Faith (Shadow Chaser)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2159
+
+  - Id: 491217
+    AegisName: C_2021RTC_Headset_2_TW
+    Name: Costume 2021RTC Runner-Up Gaming Headset
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2160
+
+  - Id: 491218
+    AegisName: C_2021RTC_Headset_3_TW
+    Name: Costume 2021RTC 3rd Place Gaming Headset
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2161
+
+  - Id: 491219
+    AegisName: C_Viva_Adul_Hat_LG1
+    Name: Costume Helm of Faith (Royal Guard)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2173
+
+  - Id: 491220
+    AegisName: C_Viva_Adul_Hat_RA1
+    Name: Costume Helm of Faith (Ranger)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2174
+
+  - Id: 491221
+    AegisName: C_Viva_Adul_Hat_GC1
+    Name: Costume Helm of Faith (Guillotine Cross)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2202
+
+  - Id: 491222
+    AegisName: C_Viva_Adul_Hat_RK1
+    Name: Costume Helm of Faith (Rune Knight)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2207
+
+  - Id: 491223
+    AegisName: C_Viva_Adul_Hat_WM1
+    Name: Costume Helm of Faith (Minstrel & Wanderer)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2208
+
+  - Id: 491224
+    AegisName: C_Viva_Adul_Hat_NC1
+    Name: Costume Helm of Faith (Mechanic)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2209
+
+  - Id: 491225
+    AegisName: C_Viva_Adul_Hat_GN1
+    Name: Costume Helm of Faith (Genetic)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2210
+
+  - Id: 491226
+    AegisName: C_Viva_Adul_Hat_KO1
+    Name: Costume Helm of Faith (Kagerou & Oboro)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2217
+
+  - Id: 491227
+    AegisName: C_Viva_Adul_Hat_RL1
+    Name: Costume Helm of Faith (Rebellion)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2218
+
+  - Id: 491228
+    AegisName: C_Viva_Adul_Hat_SP1
+    Name: Costume Helm of Faith (Soul Reaper)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2219
+
+  - Id: 491229
+    AegisName: C_Viva_Adul_Hat_SJ1
+    Name: Costume Helm of Faith (Star Emperor)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2220
+
+  - Id: 491230
+    AegisName: C_Viva_Adul_Hat_SU1
+    Name: Costume Helm of Faith (Summoner)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2221
+
+  - Id: 491231
+    AegisName: C_aegis_400488
+    Name: Costume Hairband Of Asmodeus
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2249
+
+  - Id: 491232
+    AegisName: C_Legacy_of_Wise_One_J
+    Name: Costume Legacy of Wise One
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2260
+
+  - Id: 491233
+    AegisName: C_aegis_410270
+    Name: Costume Cultist's Circlet (Strength)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2288
+
+  - Id: 491234
+    AegisName: C_Ear_OF_Bloody
+    Name: Costume Bloody Ears
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2318
+
+  - Id: 491235
+    AegisName: C_Ear_OF_Abyss
+    Name: Costume Abyss Ears
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2322
+
+  - Id: 491236
+    AegisName: C_GoodnEvil_Circlet_DK
+    Name: Costume Crown of Good and Evil (Dragon Knight)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2332
+
+  - Id: 491237
+    AegisName: C_Sacred_Lapel
+    Name: Costume Sacred Lapel
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2337
+
+  - Id: 491238
+    AegisName: C_Red_Baby_Dragon_LT
+    Name: Costume Baby Red Dragon Hat-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2339
+
+  - Id: 491239
+    AegisName: C_Sanctus
+    Name: Costume Sanctus
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2351
+
+  - Id: 491240
+    AegisName: C_Wild_Beast
+    Name: Costume Wild Beast
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2352
+
+  - Id: 491241
+    AegisName: C_Ghost_Fire
+    Name: Costume Phantom Fireball
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2353
+
+  - Id: 491242
+    AegisName: C_Dragon_Circlet
+    Name: Costume Dragon Circlet
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2358
+
+  - Id: 491243
+    AegisName: C_Gothic_HW_TW_LT
+    Name: Costume Fallen Wing Hairpin-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2372
+
+  - Id: 491244
+    AegisName: C_Spade_Ace_Melee
+    Name: Costume Ace of Spades in Mouth (Magical)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2374
+
+  - Id: 491245
+    AegisName: C_Wildcat_Knit_Cap_W
+    Name: Costume Bobcat Knit Hat (White)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2381
+
+  - Id: 491246
+    AegisName: C_Diamond_Ace_Range
+    Name: Costume Ace of Diamonds in Mouth (Long Ranged Phy
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2383
+
+  - Id: 491247
+    AegisName: C_Poenetentia_B_Crown
+    Name: Costume Confession Courage Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2393
+
+  - Id: 491248
+    AegisName: C_Poenetentia_V_Crown
+    Name: Costume Confession Domineering Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2394
+
+  - Id: 491249
+    AegisName: C_Poenetentia_D_Crown
+    Name: Costume Penance Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2402
+
+  - Id: 491250
+    AegisName: C_Remorse_Crown
+    Name: Costume Remorse Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2408
+
+  - Id: 491251
+    AegisName: C_Mobile_Support_Systems
+    Name: Costume Portable Support System
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2414
+
+  - Id: 491252
+    AegisName: C_Flash_of_Lightning
+    Name: Costume The Brandishing
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2415
+
+  - Id: 491253
+    AegisName: C_Poenetentia_H_Crown
+    Name: Costume Penance Glory Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2416
+
+  - Id: 491254
+    AegisName: C_Time_DM_R_Crown_DK
+    Name: Costume Time Dimensions Rune Crown (Dragon Knight
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2441
+
+  - Id: 491255
+    AegisName: C_2023Seppay_02
+    Name: Costume The Truth of Creation and Soul-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2442
+
+  - Id: 491256
+    AegisName: C_2023Seppay_03
+    Name: Costume Genlin Heirs-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2443
+
+  - Id: 491257
+    AegisName: C_2023Seppay_04
+    Name: Costume Elite Force Cap-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2444
+
+  - Id: 491258
+    AegisName: C_2023Seppay_05
+    Name: Costume The Meow Family's Paycheck-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2445
+
+  - Id: 491259
+    AegisName: C_2023Seppay_06
+    Name: Costume Potential to Inspire Adventure Cap-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2446
+
+  - Id: 491260
+    AegisName: C_Clover_Ace_Defense
+    Name: Costume Ace of Clovers in Mouth (Defense)
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2448
+
+  - Id: 491261
+    AegisName: C_TwinCannon_LT_TW
+    Name: Costume Twin Cannon-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2497
+
+  - Id: 491262
+    AegisName: C_Stardust_Crown_SV
+    Name: Costume Silver Stardust Crown    # !todo check en
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2500
+
+  - Id: 491263
+    AegisName: C_White_Fox_Bamboo_Hat
+    Name: Costume White Fox Bamboo Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2505
+
+  - Id: 491264
+    AegisName: C_Stardust_Crown_VI
+    Name: Costume Violet Stardust Crown    # !todo check en
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2506
+
+  - Id: 491265
+    AegisName: C_Soul_Mastery_Crown
+    Name: Costume Soul Mastery Crown
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2519
+
+  - Id: 491266
+    AegisName: C_Handiness_Telescope_LT
+    Name: Costume Lightweight Telescope-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2544
+
+  - Id: 491267
+    AegisName: C_Rescue_whistle_LT
+    Name: Costume Survival Whistle-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2545
+
+  - Id: 491268
+    AegisName: C_Astraea_Helm_LT
+    Name: Costume Asteria's Helm-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2565
+
+  - Id: 491269
+    AegisName: C_Yorscalp_P_Circlet
+    Name: Costume Yorscalp Crown of Execution
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2591
+
+  - Id: 491270
+    AegisName: C_Yorscalp_M_Circlet
+    Name: Costume Yorscalp Crown of Judgment
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2592
+
+  - Id: 491271
+    AegisName: C_Leviathan_Helm
+    Name: Costume Leviathan Helm
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2608
+
+  - Id: 491272
+    AegisName: C_Mob_Scarf_LT
+    Name: Costume Mob Scarf-LT
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Low: true
+    ArmorLevel: 1
+    View: 2645
+
+  - Id: 491273
+    AegisName: C_Blue_Astrologer_Hat
+    Name: Costume Astrologer Triangle Hat
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2663
+
+  - Id: 491274
+    AegisName: C_Sky_Rune_Crown_IG
+    Name: Costume Celestial Rune Crown (Imperial Guard)    
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2692
+
+  - Id: 491275
+    AegisName: C_Frontier_R_Crown_DK
+    Name: Costume Frontier Rune Crown (Dragon Knight)    # 
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Top: true
+    ArmorLevel: 1
+    View: 2733
+
+
+  # === 1898 costumes manquants générés ===
+  - Id: 492704
+    AegisName: C_Battle_Processor_Mid
+    Name: Costume Battle Processor
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 1552
+
+  - Id: 492705
+    AegisName: C_Hairband_Of_Asmodeus_Mid
+    Name: Costume Hairband Of Asmodeus
+    Type: Armor
+    Buy: 0
+    Weight: 10
+    Locations:
+      Costume_Head_Mid: true
+    ArmorLevel: 1
+    View: 2249
