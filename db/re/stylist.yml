@@ -4490,1200 +4490,2136 @@ Body:
   - Look: Head_Top
     Options:
       - Index: 1
-        Value: C_Twin_Milkyway
+        Value: C_Valkyrie_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 2
-        Value: C_Twin_Milkyway_N
+        Value: C_Angelic_Long_RSV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 3
-        Value: C_Wonderful_Long
+        Value: C_Angelic_Long_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 4
-        Value: C_Wonderful_Long_N
+        Value: C_Angelic_Long_RBD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 5
-        Value: C_CB_Fullb_Twosideup
+        Value: C_Angelic_Long_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 6
-        Value: C_Deep_You_N
+        Value: C_N_Piamette_RollHair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 7
-        Value: C_WH_Fox_Hood_Twin_N
+        Value: C_Feather_Hair_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 8
-        Value: C_RAM_Hair_OM
+        Value: C_Feather_Hair_TT
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 9
-        Value: C_RAM_Hair_WH
+        Value: C_Waggy_Nyar_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 10
-        Value: C_RAM_Hair_JBL
+        Value: C_Snug_Nyar_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 11
-        Value: C_RAM_Hair_LPP
+        Value: C_Twin_Milkyway
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 12
-        Value: C_RAM_Hair_LB
+        Value: C_Twin_Milkyway_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 13
-        Value: C_RAM_Hair_CB
+        Value: C_Wonderful_Long
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 14
-        Value: C_RAM_Hair_YL
+        Value: C_Wonderful_Long_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 15
-        Value: C_RAM_Hair_BG
+        Value: C_CB_Fullb_Twosideup
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 16
-        Value: C_HN_Hair_OM
+        Value: C_CB_Fullb_Twintails
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 17
-        Value: C_HN_Hair_WH
+        Value: C_Deep_You
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 18
-        Value: C_HN_Hair_JBL
+        Value: C_Deep_You_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 19
-        Value: C_HN_Hair_LPP
+        Value: C_Rigel_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 20
-        Value: C_HN_Hair_LB
+        Value: C_Knit_Ribbon_Lowtwin_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 21
-        Value: C_HN_Hair_CB
+        Value: C_Knit_Ribbon_Lowtwin
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 22
-        Value: C_HN_Hair_YL
+        Value: C_WH_Fox_Hood_Twin_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 23
-        Value: C_HN_Hair_BG
+        Value: C_Wanderer_Curl_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 24
-        Value: C_S_Two_Side_Up_BLP
+        Value: C_Wanderer_Curl_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 25
-        Value: C_S_Two_Side_Up_SV
+        Value: C_Wanderer_Curl_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 26
-        Value: C_S_Two_Side_Up_BDP
+        Value: C_Wanderer_Curl_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 27
-        Value: C_S_Two_Side_Up_BD
+        Value: C_RAM_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 28
-        Value: C_Traditors_Low_Tail
+        Value: C_RAM_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 29
-        Value: C_Bell_Cat_Hair
+        Value: C_RAM_Hair_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 30
-        Value: C_Cha_Ex_Twin
+        Value: C_RAM_Hair_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 31
-        Value: C_Signon_Loop
+        Value: C_RAM_Hair_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 32
-        Value: C_Chewy_Low_Twin
+        Value: C_RAM_Hair_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 33
-        Value: C_Neon_Half_Long
+        Value: C_RAM_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 34
-        Value: C_RA_Hair_OM
+        Value: C_RAM_Hair_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 35
-        Value: C_RA_Hair_WH
+        Value: C_HN_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 36
-        Value: C_RA_Hair_JBL
+        Value: C_HN_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 37
-        Value: C_RA_Hair_LPP
+        Value: C_HN_Hair_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 38
-        Value: C_RA_Hair_LB
+        Value: C_HN_Hair_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 39
-        Value: C_RA_Hair_CB
+        Value: C_HN_Hair_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 40
-        Value: C_RA_Hair_YL
+        Value: C_HN_Hair_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 41
-        Value: C_RA_Hair_BG
+        Value: C_HN_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 42
-        Value: C_MN_Hair_OM
+        Value: C_HN_Hair_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 43
-        Value: C_MN_Hair_WH
+        Value: C_S_Two_Side_Up_BLP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 44
-        Value: C_MN_Hair_JBL
+        Value: C_S_Two_Side_Up_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 45
-        Value: C_MN_Hair_LPP
+        Value: C_S_Two_Side_Up_BDP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 46
-        Value: C_MN_Hair_LB
+        Value: C_S_Two_Side_Up_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 47
-        Value: C_MN_Hair_CB
+        Value: C_Sparkly_Rainbow_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 48
-        Value: C_MN_Hair_YL
+        Value: C_Braids_Wave
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 49
-        Value: C_MN_Hair_BG
+        Value: C_Traditors_Low_Tail
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 50
-        Value: C_GCM_Hair_OM
+        Value: C_Angel_Berry_Wig_N
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 51
-        Value: C_GCM_Hair_WH
+        Value: C_Bell_Cat_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 52
-        Value: C_GCM_Hair_JBL
+        Value: C_Cha_Ex_Twin
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 53
-        Value: C_GCM_Hair_LPP
+        Value: C_Angel_Berry_Wig
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 54
-        Value: C_GCM_Hair_LB
+        Value: C_Ribbon_Braid_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 55
-        Value: C_GCM_Hair_CB
+        Value: C_Signon_Loop
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 56
-        Value: C_GCM_Hair_YL
+        Value: C_Randgris_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 57
-        Value: C_GCM_Hair_BG
+        Value: C_Chewy_Low_Twin
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 58
-        Value: C_Rose_Wave_SVB
+        Value: C_Neon_Half_Long
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 59
-        Value: C_Rose_Wave_SV
+        Value: C_White_Rabbit_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 60
-        Value: C_Rose_Wave_BDP
+        Value: C_Meer_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 61
-        Value: C_Rose_Wave_BD
+        Value: C_RA_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 62
-        Value: C_GC_Hair_OM
+        Value: C_RA_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 63
-        Value: C_TV_Hair_PK
+        Value: C_RA_Hair_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 64
-        Value: C_Ocean_Color_Long
+        Value: C_RA_Hair_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 65
-        Value: C_Skia_Two_Side_Up
+        Value: C_RA_Hair_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 66
-        Value: C_Eternal_Rose
+        Value: C_RA_Hair_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 67
-        Value: C_Twinkle_Wave
+        Value: C_RA_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 68
-        Value: C_Starry_Long_Wave
+        Value: C_RA_Hair_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 69
-        Value: C_Twinkle_Twin_B
+        Value: C_MN_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 70
-        Value: C_Dreaming_Rose_Long
+        Value: C_MN_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 71
-        Value: C_WL_Hair_YL
+        Value: C_MN_Hair_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 72
-        Value: C_WL_Hair_WH
+        Value: C_MN_Hair_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 73
-        Value: C_WL_Hair_RD
+        Value: C_MN_Hair_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 74
-        Value: C_WL_Hair_PP
+        Value: C_MN_Hair_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 75
-        Value: C_WL_Hair_PK
+        Value: C_MN_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 76
-        Value: C_WL_Hair_OM
+        Value: C_MN_Hair_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 77
-        Value: C_WL_Hair_GN
+        Value: C_GCM_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 78
-        Value: C_WL_Hair_BL
+        Value: C_GCM_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 79
-        Value: C_Rocking_Short
+        Value: C_GCM_Hair_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 80
-        Value: C_Twinkle_Twin
+        Value: C_GCM_Hair_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 81
-        Value: C_Silky_Long_SV
+        Value: C_GCM_Hair_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 82
-        Value: C_Silky_Long_BD
+        Value: C_GCM_Hair_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 83
-        Value: C_Long_Wave_LBW
+        Value: C_GCM_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 84
-        Value: C_WL_Hair_BU
+        Value: C_GCM_Hair_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 85
-        Value: C_Inner_Color_Long
+        Value: C_Rose_Wave_SVB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 86
-        Value: C_Hair_Bun_Wave
+        Value: C_Rose_Wave_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 87
-        Value: C_White_Corone
+        Value: C_Rose_Wave_BDP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 88
-        Value: C_Long_Wave_SV
+        Value: C_Rose_Wave_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 89
-        Value: C_Long_Wave_BD
+        Value: C_Cat_Straight_Long_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 90
-        Value: C_OneEyedJack
+        Value: C_GC_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 91
-        Value: C_YL_Cat_Eyes
+        Value: C_Temari_Candy_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 92
-        Value: C_WH_Cat_Eyes
+        Value: C_TV_Hair_PK
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 93
-        Value: C_Blink_Eyes_Forest
+        Value: C_Ocean_Color_Long
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 94
-        Value: C_Blink_Eyes_WH_Serpent
+        Value: C_Skia_Two_Side_Up
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 95
-        Value: C_Eyes_Closed
+        Value: C_Wanderer_Curl_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 96
-        Value: C_Eyes_Phen
+        Value: C_Chocolat_Rabbit_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 97
-        Value: C_Blink_Eyes_A_Dragon
+        Value: C_Eternal_Rose
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 98
-        Value: C_Blink_Eyes_Bloody
+        Value: C_VIP_Hair_2023
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 99
-        Value: C_Star_Eyepatch
+        Value: C_White_Serpent_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 100
-        Value: C_Intake_PP
+        Value: C_Twinkle_Wave
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 101
-        Value: C_Intake_OM
+        Value: C_Snow_Rabbit_Wig
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 102
-        Value: C_Intake_WH
+        Value: C_Braid_Ring
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 103
-        Value: C_Intake_BL
+        Value: C_Silky_Long_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 104
-        Value: C_Intake_GN
+        Value: C_Starry_Ribbon_Twin
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 105
-        Value: C_Intake_YL
+        Value: C_Starry_Long_Wave
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 106
-        Value: C_Intake_RD
+        Value: C_Flower_L_Knitting
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 107
-        Value: C_Intake_BU
+        Value: C_Twinkle_Twin_B
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 108
-        Value: C_Carefree_Face
+        Value: C_Alpha_Long_Pony
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 109
-        Value: C_Blink_Eyes_Golden
+        Value: C_Dreaming_Rose_Long
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 110
-        Value: C_Country_Tail_PP
+        Value: C_SR_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 111
-        Value: C_Country_Tail_OM
+        Value: C_SR_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 112
-        Value: C_Country_Tail_WH
+        Value: C_SR_Hair_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 113
-        Value: C_Country_Tail_BL
+        Value: C_SR_Hair_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 114
-        Value: C_Country_Tail_GN
+        Value: C_SR_Hair_PK
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 115
-        Value: C_Country_Tail_YL
+        Value: C_SR_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 116
-        Value: C_Country_Tail_RD
+        Value: C_SR_Hair_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 117
-        Value: C_Country_Tail_BU
+        Value: C_SR_Hair_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 118
-        Value: C_Bun_Twin_Tail_PP
+        Value: C_WL_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 119
-        Value: C_Bun_Twin_Tail_OM
+        Value: C_WL_Hair_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 120
-        Value: C_Bun_Twin_Tail_WH
+        Value: C_WL_Hair_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 121
-        Value: C_Bun_Twin_Tail_BL
+        Value: C_WL_Hair_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 122
-        Value: C_Bun_Twin_Tail_GN
+        Value: C_WL_Hair_PK
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 123
-        Value: C_Bun_Twin_Tail_YL
+        Value: C_WL_Hair_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 124
-        Value: C_Bun_Twin_Tail_RD
+        Value: C_WL_Hair_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 125
-        Value: C_Bun_Twin_Tail_BU
+        Value: C_WL_Hair_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 126
-        Value: C_RK_Hair_WH
+        Value: C_Rocking_Short
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 127
-        Value: C_RK_Hair_RD
+        Value: C_Twinkle_Twin
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 128
-        Value: C_RK_Hair_PP
+        Value: C_SR_Hair_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 129
-        Value: C_RK_Hair_PK
+        Value: C_Silky_Long_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 130
-        Value: C_RK_Hair_GN
+        Value: C_Silky_Long_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 131
-        Value: C_RK_Hair_BU
+        Value: C_Long_Wave_LBW
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 132
-        Value: C_RK_Hair_BL
+        Value: C_Kururinpa_Hair_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 133
-        Value: C_Elegant_Wave
+        Value: C_Mermaid_Wig_Peach
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 134
-        Value: C_L_Knitting_Low_Twin
+        Value: C_WL_Hair_BU
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 135
-        Value: C_Blink_Eyes_Sakura
+        Value: C_Inner_Color_Long
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 136
-        Value: C_Fluffy_Semi_Long_SV
+        Value: C_L_Knitting_Low_Twin_W
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 137
-        Value: c_Sweet_Corone
+        Value: C_Hopping_Twin_Pigtail
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 138
-        Value: C_Hair_Of_The_Strong_R
+        Value: C_AB_Hair_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 139
-        Value: C_Signon_Princ_Wave_PP
+        Value: C_AB_Hair_PK
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 140
-        Value: C_Signon_Princ_Wave_OM
+        Value: C_AB_Hair_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 141
-        Value: C_Signon_Princ_Wave_WH
+        Value: C_AB_Hair_BU
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 142
-        Value: C_Signon_Princ_Wave_BL
+        Value: C_AB_Hair_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 143
-        Value: C_Signon_Princ_Wave_GN
+        Value: C_AB_Hair_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 144
-        Value: C_Signon_Princ_Wave_YL
+        Value: C_Hair_Bun_Wave
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 145
-        Value: C_Signon_Princ_Wave_RD
+        Value: C_White_Corone
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 146
-        Value: C_Signon_Princ_Wave_BU
+        Value: C_Fluffy_Semi_Long_LPP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 147
-        Value: C_Airy_Two_Side_Up_SV
+        Value: C_Fluffy_Semi_Long_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 148
-        Value: C_Airy_Two_Side_Up_BD
+        Value: C_Fluffy_Semi_Long_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 149
-        Value: C_Blink_Eyes_Cocktai_BU
+        Value: C_Fluffy_Semi_Long_JBL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 150
-        Value: C_Halloween_Cat_Short
+        Value: C_Fluffy_Semi_Long_BG
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 151
-        Value: C_Rabbit_Two_Side_Up
+        Value: C_Fluffy_Semi_Long_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 152
-        Value: C_Medium_Wave_BD
+        Value: C_Fluffy_Semi_Long_CB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 153
-        Value: C_Smiling_Eyes
+        Value: C_Fluffy_Semi_Long_LB
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 154
-        Value: C_Fluffy_Semi_Long
+        Value: C_Long_Wave_SV
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 155
-        Value: C_Kururinpa_Hair
+        Value: C_Long_Wave_BD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 156
-        Value: C_Fairy_Long_BDK
+        Value: C_Airy_Two_Side_Up_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 157
-        Value: C_Geisha_Make
+        Value: C_Fishbone_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 158
-        Value: C_Volume_Low_Twin_WHK
+        Value: C_OneEyedJack
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 159
-        Value: C_Medium_Wave
+        Value: C_Japanes_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 160
-        Value: C_Gemini_RedEyes
+        Value: C_YL_Cat_Eyes
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 161
-        Value: C_Volume_Low_TwinK
+        Value: C_WH_Cat_Eyes
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 162
-        Value: C_Straight_Long_BL
+        Value: C_Blink_Eyes_Forest
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 163
-        Value: C_Lolita_Two_Side_Up
+        Value: C_Blink_Eyes_WH_Serpent
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 164
-        Value: C_Blinking_Eyes
+        Value: C_Eyes_Closed
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 165
-        Value: C_Cowlick_PP_V
+        Value: C_Eyes_Phen
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 166
-        Value: C_Cowlick_OM_V
+        Value: C_Blink_Eyes_D_Freyja
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 167
-        Value: C_Cowlick_WH_V
+        Value: C_Blink_Eyes_A_Dragon
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 168
-        Value: C_Cowlick_BL_V
+        Value: C_Blink_Eyes_Bloody
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 169
-        Value: C_Cowlick_GN_V
+        Value: C_Blink_Eyes_Frozen
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 170
-        Value: C_Cowlick_YL_V
+        Value: C_Star_Eyepatch
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 171
-        Value: C_Cowlick_RD_V
+        Value: C_B_Thin_Eyes_B_TW
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 172
-        Value: C_Cowlick_BU_V
+        Value: C_Intake_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 173
-        Value: C_Straightpony_PP_V
+        Value: C_Intake_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 174
-        Value: C_Straightpony_OM_V
+        Value: C_Intake_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 175
-        Value: C_Straightpony_WH_V
+        Value: C_Intake_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 176
-        Value: C_Straightpony_BL_V
+        Value: C_Intake_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 177
-        Value: C_Straightpony_GN_V
+        Value: C_Intake_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 178
-        Value: C_Straightpony_YL_V
+        Value: C_Intake_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 179
-        Value: C_Straightpony_RD_V
+        Value: C_Intake_BU
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 180
-        Value: C_Straightpony_BU_V
+        Value: C_Carefree_Face
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 181
-        Value: C_Long_Pony_PP
+        Value: C_Blink_Eyes_Golden
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 182
-        Value: C_Long_Pony_OM
+        Value: C_Braid_Half_Up_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 183
-        Value: C_Long_Pony_WH
+        Value: C_Braid_Half_Up_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 184
-        Value: C_Long_Pony_BL
+        Value: C_Braid_Half_Up_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 185
-        Value: C_Long_Pony_GN
+        Value: C_Braid_Half_Up_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 186
-        Value: C_Long_Pony_YL
+        Value: C_Braid_Half_Up_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 187
-        Value: C_Long_Pony_RD
+        Value: C_Braid_Half_Up_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 188
-        Value: C_Long_Pony_BU
+        Value: C_Braid_Half_Up_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 189
-        Value: C_Roll_Twin_PP
+        Value: C_Braid_Half_Up_BU
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 190
-        Value: C_Roll_Twin_OM
+        Value: C_Country_Tail_PP
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 191
-        Value: C_Roll_Twin_WH
+        Value: C_Country_Tail_OM
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 192
-        Value: C_Roll_Twin_BL
+        Value: C_Country_Tail_WH
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 193
-        Value: C_Roll_Twin_GN
+        Value: C_Country_Tail_BL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 194
-        Value: C_Roll_Twin_YL
+        Value: C_Country_Tail_GN
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 195
-        Value: C_Roll_Twin_RD
+        Value: C_Country_Tail_YL
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 196
-        Value: C_Roll_Twin_BU
+        Value: C_Country_Tail_RD
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 197
-        Value: C_Cat_Eye
+        Value: C_Country_Tail_BU
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 198
-        Value: C_Devoted_Eyes
+        Value: C_VIP_Hair_2025
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 199
-        Value: C_Moon_Eyepatch
+        Value: C_Demi_Freyja_Hair
         CostsHuman:
             Price: 10000
         CostsDoram:
             Price: 10000
       - Index: 200
+        Value: C_RA_Hair_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 201
+        Value: C_Wanderer_Curl
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 202
+        Value: C_Bun_Twin_Tail_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 203
+        Value: C_Bun_Twin_Tail_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 204
+        Value: C_Bun_Twin_Tail_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 205
+        Value: C_Bun_Twin_Tail_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 206
+        Value: C_Bun_Twin_Tail_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 207
+        Value: C_Bun_Twin_Tail_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 208
+        Value: C_Bun_Twin_Tail_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 209
+        Value: C_Bun_Twin_Tail_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 210
+        Value: C_Black_Dragon_Style
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 211
+        Value: C_VIP_Hair_2024
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 212
+        Value: C_VIP_Hair_Male
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 213
+        Value: C_VIP_Hair_Female
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 214
+        Value: C_AB_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 215
+        Value: C_AB_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 216
+        Value: C_AB_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 217
+        Value: C_AB_Hair_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 218
+        Value: C_RK_Hair_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 219
+        Value: C_RK_Hair_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 220
+        Value: C_RK_Hair_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 221
+        Value: C_RK_Hair_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 222
+        Value: C_RK_Hair_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 223
+        Value: C_RK_Hair_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 224
+        Value: C_RK_Hair_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 225
+        Value: C_RK_Hair_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 226
+        Value: C_RK_Hair_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 227
+        Value: C_Frantic_Looking
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 228
+        Value: C_Elegant_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 229
+        Value: C_L_Knitting_Low_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 230
+        Value: C_Blink_Eyes_Sakura
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 231
+        Value: C_Miyabi_Long_Hair_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 232
+        Value: C_Blinking_Eyes_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 233
+        Value: C_Fluffy_Semi_Long_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 234
+        Value: C_Fairy_Long_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 235
+        Value: c_Sweet_Corone
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 236
+        Value: C_Blanc_Neige_Prince
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 237
+        Value: C_Hair_Of_The_Strong_R
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 238
+        Value: C_Exotic_Bob_R_BW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 239
+        Value: C_Exotic_Bob_R_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 240
+        Value: C_Exotic_Bob_R_BG
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 241
+        Value: C_Exotic_Bob_L_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 242
+        Value: C_Exotic_Bob_L_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 243
+        Value: C_Exotic_Bob_L_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 244
+        Value: C_Exotic_Bob_L_LB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 245
+        Value: C_Signon_Princ_Wave_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 246
+        Value: C_Signon_Princ_Wave_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 247
+        Value: C_Signon_Princ_Wave_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 248
+        Value: C_Signon_Princ_Wave_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 249
+        Value: C_Signon_Princ_Wave_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 250
+        Value: C_Signon_Princ_Wave_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 251
+        Value: C_Signon_Princ_Wave_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 252
+        Value: C_Signon_Princ_Wave_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 253
+        Value: C_Airy_Two_Side_Up_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 254
+        Value: C_Airy_Two_Side_Up_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 255
+        Value: C_Blink_Eyes_Cocktai_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 256
+        Value: C_Lovely_Ribbon_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 257
+        Value: C_Halloween_Cat_Short
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 258
+        Value: C_Rabbit_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 259
+        Value: C_Shih_Tzu_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 260
+        Value: C_Piamette_Roll_Hair_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 261
+        Value: C_Side_Tail_BU_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 262
+        Value: C_Side_Tail_RD_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 263
+        Value: C_Side_Tail_YL_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 264
+        Value: C_Side_Tail_GN_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 265
+        Value: C_Side_Tail_BL_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 266
+        Value: C_Side_Tail_WH_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 267
+        Value: C_Side_Tail_OM_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 268
+        Value: C_Side_Tail_PP_M_TW
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 269
+        Value: C_Volume_Low_Twin_CB
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 270
+        Value: C_Medium_Wave_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 271
+        Value: C_Blinking_Eyes_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 272
+        Value: C_Nine_Tail_Fox_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 273
+        Value: C_Smiling_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 274
+        Value: C_Fluffy_Semi_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 275
+        Value: C_Kururinpa_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 276
+        Value: C_Fairy_Long_BDK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 277
+        Value: C_Mermaid_Wig
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 278
+        Value: C_Miyabi_Long_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 279
+        Value: C_Straight_Long_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 280
+        Value: C_Straight_Long_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 281
+        Value: C_Straight_Long_LPP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 282
+        Value: C_Straight_Long_JBL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 283
+        Value: C_Straight_Long_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 284
+        Value: C_Straight_Long_GL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 285
+        Value: C_Straight_Long_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 286
+        Value: C_Straight_Long_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 287
+        Value: C_Fairy_Long_SV
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 288
+        Value: C_Fairy_Long_BD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 289
+        Value: C_Geisha_Make
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 290
+        Value: C_Volume_Low_Twin_WHK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 291
+        Value: C_Medium_Wave
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 292
+        Value: C_Electro_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 293
+        Value: C_Blue_EyeShadow_JP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 294
+        Value: C_Piamette_Roll_Hair
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 295
+        Value: C_Gemini_RedEyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 296
+        Value: C_Cat_Ear_Long
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 297
+        Value: C_Cat_Ear_Short
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 298
+        Value: C_Volume_Low_Twin_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 299
+        Value: C_Eleanor_Wig_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 300
+        Value: C_Costume06_L
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 301
+        Value: C_Straight_Long_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 302
+        Value: C_Costume08_L
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 303
+        Value: C_Lolita_Two_Side_Up
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 304
+        Value: C_Alice_Wig_PK
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 305
+        Value: C_Nydhog_Wig_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 306
+        Value: C_Eleanor_Wig_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 307
+        Value: C_Blinking_Thin_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 308
+        Value: C_Volume_Low_Twin
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 309
+        Value: C_Alice_Wig
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 310
+        Value: C_Blinking_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 311
+        Value: C_Loosewavetwin_PP_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 312
+        Value: C_Loosewavetwin_OM_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 313
+        Value: C_Loosewavetwin_WH_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 314
+        Value: C_Loosewavetwin_GN_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 315
+        Value: C_Loosewavetwin_YL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 316
+        Value: C_Loosewavetwin_RD_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 317
+        Value: C_Loosewavetwin_BU_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 318
+        Value: C_Cowlick_PP_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 319
+        Value: C_Cowlick_OM_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 320
+        Value: C_Cowlick_WH_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 321
+        Value: C_Cowlick_GN_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 322
+        Value: C_Cowlick_YL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 323
+        Value: C_Cowlick_RD_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 324
+        Value: C_Cowlick_BU_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 325
+        Value: C_Straightpony_PP_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 326
+        Value: C_Straightpony_OM_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 327
+        Value: C_Straightpony_WH_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 328
+        Value: C_Straightpony_GN_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 329
+        Value: C_Straightpony_YL_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 330
+        Value: C_Straightpony_RD_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 331
+        Value: C_Straightpony_BU_V
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 332
+        Value: C_Nydhog_Wig
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 333
+        Value: C_Long_Pony_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 334
+        Value: C_Long_Pony_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 335
+        Value: C_Long_Pony_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 336
+        Value: C_Long_Pony_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 337
+        Value: C_Long_Pony_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 338
+        Value: C_Long_Pony_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 339
+        Value: C_Long_Pony_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 340
+        Value: C_Long_Pony_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 341
+        Value: C_Roll_Twin_PP
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 342
+        Value: C_Roll_Twin_OM
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 343
+        Value: C_Roll_Twin_WH
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 344
+        Value: C_Roll_Twin_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 345
+        Value: C_Roll_Twin_GN
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 346
+        Value: C_Roll_Twin_YL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 347
+        Value: C_Roll_Twin_RD
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 348
+        Value: C_Roll_Twin_BU
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 349
+        Value: C_Costume04_L
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 350
+        Value: C_Loose_Wave_Twin_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 351
+        Value: C_Cowlick_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 352
+        Value: C_Straight_Pony_BL
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 353
+        Value: C_Cat_Eye
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 354
+        Value: C_Devoted_Eyes
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 355
+        Value: C_Moon_Eyepatch
+        CostsHuman:
+            Price: 10000
+        CostsDoram:
+            Price: 10000
+      - Index: 356
         Value: C_Gemini_Eyes
         CostsHuman:
             Price: 10000
