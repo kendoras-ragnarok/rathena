@@ -1,0 +1,8 @@
+Header:
+  Type: GLOBAL_DROP_DB
+  Version: 1
+
+Body:
+  - ItemId: 674
+    Rate: 1.0
+    Global: true

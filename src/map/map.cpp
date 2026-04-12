@@ -2,6 +2,7 @@
 // For more information, see LICENCE in the main folder
 
 #include "map.hpp"
+#include "global_drop.hpp"
 
 #include <cstdlib>
 #include <cmath>
@@ -5430,6 +5431,7 @@ bool MapServer::initialize( int32 argc, char *argv[] ){
 	do_init_cashshop();
 	do_init_skill();
 	do_init_mob();
+	global_drop_db.load();
 	do_init_pc();
 	do_init_status();
 	do_init_party();

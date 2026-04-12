@@ -2,6 +2,7 @@
 // For more information, see LICENCE in the main folder
 
 #include "mob.hpp"
+#include "global_drop.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -3422,6 +3423,64 @@ int32 mob_dead(mob_data *md, block_list *src, int32 type)
 		}
 
 		// There are drop items.
+		// === Global Drop System ===
+		if ( !md->master_id && md->special_state.ai == AI_NONE && !map_getmapflag(m, MF_NOMOBLOOT) ) {
+			map_session_data* gd_sd = first_sd != nullptr ? first_sd : (second_sd != nullptr ? second_sd : third_sd);
+
+			if ( gd_sd != nullptr ) {
+				const char* gd_mapname = map[md->m].name;
+				int gd_mob_id = md->mob_id;
+
+				for ( auto& pair : global_drop_db ) {
+					std::shared_ptr<s_global_drop> gd_entry = pair.second;
+					if ( !gd_entry ) continue;
+
+					bool has_map = !gd_entry->map.empty();
+					bool has_mob = gd_entry->mob_id != 0;
+					bool match   = false;
+
+					if ( has_map && has_mob )
+						match = ( gd_entry->map == gd_mapname && gd_entry->mob_id == gd_mob_id );
+					else if ( has_mob )
+						match = ( gd_entry->mob_id == gd_mob_id );
+					else if ( has_map )
+						match = ( gd_entry->map == gd_mapname );
+					else
+						match = true;
+
+					if ( !match ) continue;
+
+					int threshold = (int)( gd_entry->rate * 100.0f );
+					if ( threshold <= 0 ) continue;
+					if ( rnd() % 10000 >= threshold ) continue;
+
+					struct item_data* gd_id = itemdb_search( gd_entry->item_id );
+					if ( !gd_id ) continue;
+
+					struct item gd_item = {};
+					gd_item.nameid   = gd_entry->item_id;
+					gd_item.identify = 1;
+
+					bool drop_to_floor = false;
+
+					if ( pc_checkadditem( gd_sd, gd_entry->item_id, 1 ) == CHKADDITEM_OVERAMOUNT ) {
+						clif_displaymessage( gd_sd->fd, "Inventaire plein ! Le Pwic Coin est tombe au sol." );
+						drop_to_floor = true;
+					} else if ( gd_sd->weight + gd_id->weight > gd_sd->max_weight ) {
+						clif_displaymessage( gd_sd->fd, "Trop lourd ! Le Pwic Coin est tombe au sol." );
+						drop_to_floor = true;
+					}
+
+					if ( drop_to_floor ) {
+						map_addflooritem( &gd_item, 1, md->m, md->x, md->y,
+							gd_sd->status.char_id, 0, 0, 4, md->mob_id, true, DIR_CENTER, BL_CHAR|BL_PET );
+					} else {
+						pc_additem( gd_sd, &gd_item, 1, LOG_TYPE_PICKDROP_MONSTER );
+					}
+				}
+			}
+		}
+		// === Fin Global Drop System ===
 		if (!dlist->items.empty() || !lootlist->items.empty()) {
 			mob_delayed_drops[md->id] = dlist;
 			mob_looted_drops[md->id] = lootlist;
