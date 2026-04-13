@@ -23,7 +23,7 @@ static bool aa_zone_blocked(map_session_data* sd) {
 // ============================================================
 struct aa_mob_search {
 	map_session_data* sd;
-	struct mob_data*  closest;
+	struct mob_data* closest;
 	int               closest_dist;
 };
 static int aa_mob_iterator(struct block_list* bl, va_list ap) {
@@ -83,8 +83,9 @@ static struct flooritem_data* aa_find_closest_loot(map_session_data* sd) {
 // ============================================================
 //  Potions
 // ============================================================
-static const std::vector<int> aa_hp_potions = { 501, 502, 503, 504, 505, 645, 646, 547 };
-static const std::vector<int> aa_sp_potions = { 505, 526, 525 };
+static const std::vector<int> aa_hp_potions = { 547, 646, 645, 504, 503, 502, 501 };
+static const std::vector<int> aa_sp_potions = { 525, 526, 505 };
+
 static int aa_get_hp_threshold(map_session_data* sd) {
 	int val = pc_readaccountreg(sd, add_str("#AA_HP_THR"));
 	return (val >= 10 && val <= 90) ? val : AA_HP_POTION_THR;
@@ -103,13 +104,14 @@ static void aa_check_potions(map_session_data* sd) {
 	autoattack_state& state = aa_states[sd->id];
 	int64 now = gettick();
 
-	int hp_pct = (sd->status.hp * 100) / sd->status.max_hp;
-	int sp_pct = (sd->status.max_sp > 0) ? (sd->status.sp * 100) / sd->status.max_sp : 100;
+	int hp_pct = (sd->battle_status.hp * 100) / sd->battle_status.max_hp;
+	int sp_pct = (sd->battle_status.max_sp > 0) ? (sd->battle_status.sp * 100) / sd->battle_status.max_sp : 100;
 
 	if (hp_pct < aa_get_hp_threshold(sd) &&
 		DIFF_TICK(now, state.hp_potion_last_use) >= AA_POTION_COOLDOWN) {
 		aa_use_potion(sd, aa_hp_potions);
 		state.hp_potion_last_use = now;
+		return;
 	}
 
 	if (sp_pct < aa_get_sp_threshold(sd) &&
@@ -135,7 +137,7 @@ static void aa_roam(map_session_data* sd) {
 	struct map_data* mapdata = map_getmapdata(sd->m);
 	if (!mapdata) return;
 
-	// Roam autour de l'origine
+	// Tentative 1 : autour de l'origine avec distance min/max
 	for (int attempt = 0; attempt < 20; attempt++) {
 		int dist = AA_ROAM_MIN + (rnd() % (AA_ROAM_RANGE - AA_ROAM_MIN + 1));
 		double angle = (rnd() % 360) * 3.14159265 / 180.0;
@@ -151,12 +153,26 @@ static void aa_roam(map_session_data* sd) {
 		return;
 	}
 
-	// Fallback depuis position courante
-	for (int attempt = 0; attempt < 10; attempt++) {
+	// Tentative 2 : autour de la position courante
+	for (int attempt = 0; attempt < 20; attempt++) {
 		int dist = AA_ROAM_MIN + (rnd() % (AA_ROAM_RANGE - AA_ROAM_MIN + 1));
 		double angle = (rnd() % 360) * 3.14159265 / 180.0;
 		int rx = sd->x + (int)(dist * cos(angle));
 		int ry = sd->y + (int)(dist * sin(angle));
+
+		if (rx < 1 || ry < 1) continue;
+		if (rx >= mapdata->xs || ry >= mapdata->ys) continue;
+		if (!map_getcell(sd->m, (int16)rx, (int16)ry, CELL_CHKPASS)) continue;
+
+		unit_walktoxy(reinterpret_cast<block_list*>(sd), (int16)rx, (int16)ry, 0);
+		state.roam_last_move = now;
+		return;
+	}
+
+	// Tentative 3 : fallback — n'importe quelle case walkable dans un grand rayon
+	for (int attempt = 0; attempt < 50; attempt++) {
+		int rx = sd->x + (rnd() % 21) - 10;
+		int ry = sd->y + (rnd() % 21) - 10;
 
 		if (rx < 1 || ry < 1) continue;
 		if (rx >= mapdata->xs || ry >= mapdata->ys) continue;
@@ -190,42 +206,47 @@ static TIMER_FUNC(autoattack_tick) {
 	{
 		block_list* sd_bl = reinterpret_cast<block_list*>(sd);
 		int64 now = gettick();
-
-		// Detection de blocage — met a jour la position si le perso a bouge
-		if (sd->x != state.last_x || sd->y != state.last_y) {
-			state.last_x = sd->x;
-			state.last_y = sd->y;
-			state.last_move_tick = now;
-		}
-
-		// Si bloque depuis AA_STUCK_TIMEOUT ms, force un roam pour se debloquer
-		if (state.last_move_tick > 0 &&
-			DIFF_TICK(now, state.last_move_tick) > AA_STUCK_TIMEOUT) {
-			state.roam_last_move = 0;
-			aa_roam(sd);
-			state.last_move_tick = now;
-			goto reschedule;
-		}
-
 		struct mob_data* target = aa_find_closest_mob(sd);
 
 		if (target) {
+			// Detection de blocage seulement quand on a une cible
+			if (sd->x != state.last_x || sd->y != state.last_y) {
+				state.last_x = sd->x;
+				state.last_y = sd->y;
+				state.last_move_tick = now;
+			}
+			if (state.last_move_tick > 0 &&
+				DIFF_TICK(now, state.last_move_tick) > AA_STUCK_TIMEOUT) {
+				state.roam_last_move = 0;
+				aa_roam(sd);
+				state.last_move_tick = now;
+				goto reschedule;
+			}
+
 			block_list* mob_bl = reinterpret_cast<block_list*>(target);
-			int dist  = distance_bl(sd_bl, mob_bl);
+			int dist = distance_bl(sd_bl, mob_bl);
 			int range = sd->battle_status.rhw.range + 1;
 			if (dist <= range) {
 				unit_attack(sd_bl, target->id, 1);
-			} else {
+			}
+			else {
 				unit_stop_attack(sd_bl);
 				unit_walktobl(sd_bl, mob_bl, range, 1);
 			}
-		} else {
+		}
+		else {
+			// Pas de mob — reset timer blocage et roam/loot
+			state.last_move_tick = now;
+			state.last_x = sd->x;
+			state.last_y = sd->y;
+
 			struct flooritem_data* loot = aa_find_closest_loot(sd);
 			if (loot) {
 				int loot_dist = distance_bl(sd_bl, reinterpret_cast<block_list*>(loot));
 				if (loot_dist > 1)
 					unit_walktobl(sd_bl, reinterpret_cast<block_list*>(loot), 1, 1);
-			} else {
+			}
+			else {
 				aa_roam(sd);
 			}
 		}
@@ -247,22 +268,23 @@ void autoattack_toggle(map_session_data* sd, bool enable) {
 	if (!sd) return;
 	autoattack_state& state = aa_states[sd->id];
 	if (enable) {
-		if (state.active)        { clif_displaymessage(sd->fd, "[ Autoattack ] Deja actif."); return; }
+		if (state.active) { clif_displaymessage(sd->fd, "[ Autoattack ] Deja actif."); return; }
 		if (aa_zone_blocked(sd)) { clif_displaymessage(sd->fd, "[ Autoattack ] Zone interdite."); return; }
-		int64 now                = gettick();
-		state.active             = true;
-		state.buff_last_check    = (int)now;
+		int64 now = gettick();
+		state.active = true;
+		state.buff_last_check = (int)now;
 		state.hp_potion_last_use = now;
 		state.sp_potion_last_use = now;
-		state.roam_last_move     = 0;
-		state.last_move_tick     = now;
-		state.origin_x           = sd->x;
-		state.origin_y           = sd->y;
-		state.last_x             = sd->x;
-		state.last_y             = sd->y;
-		state.timer_id           = add_timer(now + AA_TICK_MS, autoattack_tick, sd->id, 0);
+		state.roam_last_move = 0;
+		state.last_move_tick = now;
+		state.origin_x = sd->x;
+		state.origin_y = sd->y;
+		state.last_x = sd->x;
+		state.last_y = sd->y;
+		state.timer_id = add_timer(now + AA_TICK_MS, autoattack_tick, sd->id, 0);
 		clif_displaymessage(sd->fd, "[ Autoattack ] Active. Bon farming !");
-	} else {
+	}
+	else {
 		if (state.timer_id != INVALID_TIMER) {
 			delete_timer(state.timer_id, autoattack_tick);
 			state.timer_id = INVALID_TIMER;

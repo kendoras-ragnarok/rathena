@@ -10,24 +10,18 @@
 	end;
 
 OnPCLoginEvent:
-	set .@today, (gettimestr("%Y%m%d", 8) + 0);
-	if (#AA_LAST_DAY == .@today) end;
 	if (countitem(50000) > 0) end;
 	getitem 50000, 1;
-	set #AA_LAST_DAY, .@today;
-	dispbottom "[ Autoattack ] Votre jeton quotidien a été ajouté à votre inventaire.";
+	dispbottom "[ Autoattack ] Votre jeton quotidien a ete ajoute a votre inventaire.";
 	end;
 
 // ============================================================
 //  2. Renouvellement à minuit pour les joueurs connectés
 // ============================================================
 OnClock0000:
-	set .@today, (gettimestr("%Y%m%d", 8) + 0);
-	if (#AA_LAST_DAY == .@today) end;
 	if (countitem(50000) > 0) end;
 	getitem 50000, 1;
-	set #AA_LAST_DAY, .@today;
-	dispbottom "[ Autoattack ] Votre jeton quotidien a été renouvelé.";
+	dispbottom "[ Autoattack ] Votre jeton quotidien a ete renouvelé.";
 	end;
 }
 
@@ -47,17 +41,17 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 	}
 
 	if (countitem(50000) > 0) {
-		mes "Jeton : ^00AA00Présent^000000";
+		mes "Jeton : ^00AA00Present^000000";
 	} else {
 		mes "Jeton : ^AA0000Absent^000000";
-		mes "Il vous sera remis demain à minuit.";
+		mes "Il vous sera remis demain a minuit.";
 	}
 
 	mes " ";
 	next;
 
 	switch (select(
-		"Activer / Désactiver",
+		"Activer / Desactiver",
 		"Seuil HP pour potions",
 		"Seuil SP pour potions",
 		"Informations",
@@ -96,18 +90,18 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 		close;
 
 	case 4:
-		mes "[Autoattack — Informations]";
+		mes "[Autoattack - Informations]";
 		mes " ";
 		mes "Utilisez votre Jeton d'Autoattack depuis";
-		mes "l'inventaire pour activer/désactiver.";
+		mes "l'inventaire pour activer/desactiver.";
 		mes " ";
 		mes "Votre personnage :";
-		mes "• Attaque les monstres proches (9 tiles)";
+		mes "• Attaque les monstres proches (15 tiles)";
 		mes "• Ramasse les items au sol (4 tiles)";
 		mes "• Utilise des potions si HP/SP bas";
 		mes "• Se rapproche si le monstre est loin";
 		mes " ";
-		mes "^AA0000Désactivé en : PvP, GvG/WoE, BG^000000";
+		mes "^AA0000Desactive en : PvP, GvG/WoE, BG^000000";
 		close;
 
 	case 5:

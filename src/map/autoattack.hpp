@@ -6,15 +6,15 @@
 #include <cmath>
 
 #define AA_TICK_MS         500
-#define AA_MOB_RANGE       15
+#define AA_MOB_RANGE       18
 #define AA_LOOT_RANGE      4
 #define AA_HP_POTION_THR   70
 #define AA_SP_POTION_THR   30
 #define AA_BUFF_CHECK_MS   5000
 #define AA_ITEM_ID         50000
-#define AA_POTION_COOLDOWN 3000
-#define AA_ROAM_RANGE      10
-#define AA_ROAM_MIN        5
+#define AA_POTION_COOLDOWN 500
+#define AA_ROAM_RANGE      12
+#define AA_ROAM_MIN        6
 #define AA_ROAM_DELAY      500
 #define AA_STUCK_TIMEOUT   3000
 
