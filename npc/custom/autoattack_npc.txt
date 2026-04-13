@@ -3,9 +3,6 @@
  * Système d'autoattack — Distribution quotidienne + menu de configuration
  */
 
-// ============================================================
-//  1. Events + Menu depuis item
-// ============================================================
 -	script	AutoAttack_Events	-1,{
 	end;
 
@@ -39,13 +36,11 @@ L_MainMenu:
 	mes "[Autoattack]";
 	mes "Bonjour ^0055FF" + strcharinfo(PC_NAME) + "^000000 !";
 	mes " ";
-
 	if (aa_isactive()) {
 		mes "Statut : ^00AA00Actif^000000";
 	} else {
 		mes "Statut : ^AA0000Inactif^000000";
 	}
-
 	if (countitem(50000) > 0) {
 		mes "Jeton : ^00AA00Present^000000";
 		set .@remaining, (3600 - #AA_TIME_USED);
@@ -55,169 +50,302 @@ L_MainMenu:
 		mes "Jeton : ^AA0000Absent^000000";
 		mes "Il vous sera remis demain a minuit.";
 	}
-
 	mes " ";
 	next;
 
 	switch (select(
 		"Activer / Desactiver",
-		"Seuil HP pour potions",
-		"Seuil SP pour potions",
+		"Regeneration",
+		"Deplacement",
 		"Configurer Buffs automatiques",
 		"Configurer Skills offensifs",
 		"Informations",
 		"Fermer"
 	)) {
-
 	case 1:
 		if (countitem(50000) == 0) {
-			mes "[Autoattack]";
-			mes "Vous n'avez pas de jeton.";
-			next;
+			dispbottom "[ Autoattack ] Vous n'avez pas de jeton.";
 			goto L_MainMenu;
 		}
 		if (#AA_TIME_USED >= 3600) {
-			mes "[Autoattack]";
-			mes "Votre temps AFK est epuise pour aujourd'hui.";
-			next;
+			dispbottom "[ Autoattack ] Temps AFK epuise pour aujourd'hui.";
 			goto L_MainMenu;
 		}
 		if (aa_mvpcheck()) {
 			mes "[Autoattack]";
 			mes "^FF8C00Attention !^000000 Un MVP est present sur cette map.";
-			mes "L'autoattack est deconseille en presence d'un MVP.";
 			next;
-			if (select("Continuer quand meme", "Annuler") == 2) {
-				goto L_MainMenu;
-			}
+			if (select("Continuer quand meme", "Annuler") == 2) goto L_MainMenu;
 		}
 		aa_toggle;
 		goto L_MainMenu;
-
 	case 2:
-		mes "[Autoattack]";
-		if (#AA_HP_THR == 0) set #AA_HP_THR, 70;
-		mes "Seuil HP actuel : ^0055FF" + #AA_HP_THR + "%^000000";
-		mes "Entrez un nouveau seuil (10 ~ 90) :";
+		goto L_RegenMenu;
+	case 3:
+		goto L_RoamMenu;
+	case 4:
+		goto L_BuffMenu;
+	case 5:
+		goto L_AtkMenu;
+	case 6:
+		goto L_InfoMenu;
+	case 7:
+		close;
+	}
+
+// ============================================================
+//  Menu Regeneration
+// ============================================================
+L_RegenMenu:
+	if (#AA_HP_THR == 0) set #AA_HP_THR, 70;
+	if (#AA_SP_THR == 0) set #AA_SP_THR, 30;
+	if (#AA_AUTOPOT == 0 && #AA_SIT_REST == 0) set #AA_AUTOPOT, 1;
+
+	mes "[Autoattack — Regeneration]";
+	mes " ";
+	if (#AA_AUTOPOT) {
+		mes "Potions automatiques : ^00AA00ON^000000";
+	} else {
+		mes "Potions automatiques : ^AA0000OFF^000000";
+	}
+	if (#AA_SIT_REST) {
+		mes "Repos automatique : ^00AA00ON^000000";
+	} else {
+		mes "Repos automatique : ^AA0000OFF^000000";
+	}
+	mes "Seuil HP (heal + repos) : ^0055FF" + #AA_HP_THR + "%^000000";
+	mes "Seuil SP (heal + repos) : ^0055FF" + #AA_SP_THR + "%^000000";
+	mes " ";
+	mes "^BBBBBB(Activer l'un desactive l'autre)^000000";
+	mes " ";
+	next;
+
+	if (#AA_AUTOPOT) {
+		set .@pot$, "^00AA00[ON]^000000 Potions automatiques";
+	} else {
+		set .@pot$, "^AA0000[OFF]^000000 Potions automatiques";
+	}
+	if (#AA_SIT_REST) {
+		set .@sit$, "^00AA00[ON]^000000 Repos automatique";
+	} else {
+		set .@sit$, "^AA0000[OFF]^000000 Repos automatique";
+	}
+
+	switch (select(
+		.@pot$,
+		.@sit$,
+		"Seuil HP (heal + repos)",
+		"Seuil SP (heal + repos)",
+		"Retour"
+	)) {
+	case 1:
+		if (#AA_AUTOPOT) {
+			set #AA_AUTOPOT, 0;
+			dispbottom "[ Autoattack ] Potions : ^AA0000OFF^000000";
+		} else {
+			set #AA_AUTOPOT, 1;
+			set #AA_SIT_REST, 0;
+			dispbottom "[ Autoattack ] Potions : ^00AA00ON^000000";
+		}
+		goto L_RegenMenu;
+	case 2:
+		if (#AA_SIT_REST) {
+			set #AA_SIT_REST, 0;
+			dispbottom "[ Autoattack ] Repos : ^AA0000OFF^000000";
+		} else {
+			set #AA_SIT_REST, 1;
+			set #AA_AUTOPOT, 0;
+			dispbottom "[ Autoattack ] Repos : ^00AA00ON^000000";
+		}
+		goto L_RegenMenu;
+	case 3:
+		mes "[Autoattack] Seuil HP (10 ~ 90) :";
 		next;
 		input .@val, 10, 90;
 		set #AA_HP_THR, .@val;
 		dispbottom "[ Autoattack ] Seuil HP : " + #AA_HP_THR + "%";
-		goto L_MainMenu;
-
-	case 3:
-		mes "[Autoattack]";
-		if (#AA_SP_THR == 0) set #AA_SP_THR, 30;
-		mes "Seuil SP actuel : ^0055FF" + #AA_SP_THR + "%^000000";
-		mes "Entrez un nouveau seuil (10 ~ 90) :";
+		goto L_RegenMenu;
+	case 4:
+		mes "[Autoattack] Seuil SP (10 ~ 90) :";
 		next;
 		input .@val, 10, 90;
 		set #AA_SP_THR, .@val;
 		dispbottom "[ Autoattack ] Seuil SP : " + #AA_SP_THR + "%";
-		goto L_MainMenu;
-
-	case 4:
-		set .@count, aa_getbuffcount();
-		if (.@count == 0) {
-			mes "[Autoattack]";
-			mes "Aucun skill de buff detecte sur votre personnage.";
-			next;
-			goto L_MainMenu;
-		}
-		set .@i, 0;
-		while (.@i < .@count) {
-			set .@skill_list[.@i], aa_getbuffskill(.@i);
-			set .@i, .@i + 1;
-		}
-		L_BuffMenu:
-		set .@menu$, "";
-		set .@i, 0;
-		while (.@i < .@count) {
-			set .@sid, .@skill_list[.@i];
-			if (aa_skillenabled(.@sid, 1)) {
-				set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
-			} else {
-				set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
-			}
-			set .@i, .@i + 1;
-		}
-		set .@menu$, .@menu$ + "Retour";
-		set .@choice, select(.@menu$);
-		if (.@choice > .@count) goto L_MainMenu;
-		set .@sid, .@skill_list[.@choice - 1];
-		if (aa_skillenabled(.@sid, 1)) {
-			aa_skilltoggle .@sid, 1, 0;
-			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
-		} else {
-			aa_skilltoggle .@sid, 1, 1;
-			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
-		}
-		goto L_BuffMenu;
-
+		goto L_RegenMenu;
 	case 5:
-		set .@count, aa_getatkcount();
-		if (.@count == 0) {
-			mes "[Autoattack]";
-			mes "Aucun skill offensif detecte sur votre personnage.";
-			next;
-			goto L_MainMenu;
-		}
-		set .@i, 0;
-		while (.@i < .@count) {
-			set .@skill_list[.@i], aa_getatkskill(.@i);
-			set .@i, .@i + 1;
-		}
-		L_AtkMenu:
-		set .@menu$, "";
-		set .@i, 0;
-		while (.@i < .@count) {
-			set .@sid, .@skill_list[.@i];
-			if (aa_skillenabled(.@sid, 0)) {
-				set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
-			} else {
-				set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
-			}
-			set .@i, .@i + 1;
-		}
-		set .@menu$, .@menu$ + "Retour";
-		set .@choice, select(.@menu$);
-		if (.@choice > .@count) goto L_MainMenu;
-		set .@sid, .@skill_list[.@choice - 1];
-		if (aa_skillenabled(.@sid, 0)) {
-			aa_skilltoggle .@sid, 0, 0;
-			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
-		} else {
-			aa_skilltoggle .@sid, 0, 1;
-			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
-		}
-		goto L_AtkMenu;
-
-	case 6:
-		mes "[Autoattack - Informations]";
-		mes " ";
-		mes "Utilisez votre Jeton d'Autoattack depuis";
-		mes "l'inventaire pour ouvrir ce menu.";
-		mes " ";
-		mes "Votre personnage :";
-		mes "• Attaque les monstres proches (15 tiles)";
-		mes "• Utilise les skills offensifs actives";
-		mes "• Lance les buffs actives automatiquement";
-		mes "• Ramasse les items au sol (4 tiles)";
-		mes "• Utilise des potions si HP/SP bas";
-		mes " ";
-		mes "^AA0000Desactive en : PvP, GvG/WoE, BG, Instances^000000";
-		mes "^AA0000Duree : 1h/jour — renouvelé a minuit^000000";
-		next;
 		goto L_MainMenu;
-
-	case 7:
-		close;
 	}
+
+// ============================================================
+//  Menu Deplacement (Roaming)
+// ============================================================
+L_RoamMenu:
+	if (#AA_ROAM_MODE == 0) set #AA_ROAM_MODE, 1;
+
+	mes "[Autoattack — Deplacement]";
+	mes " ";
+	if (#AA_ROAM) {
+		mes "Roaming : ^00AA00ON^000000";
+	} else {
+		mes "Roaming : ^AA0000OFF^000000";
+	}
+	if (#AA_ROAM_MODE == 1) {
+		mes "Mode : ^0055FF1 — Centre fixe^000000";
+		mes "^BBBBBBRoam autour du point d'activation.^000000";
+	} else {
+		mes "Mode : ^0055FF2 — Expansif^000000";
+		mes "^BBBBBBRoam vers la zone la plus dense en mobs.^000000";
+	}
+	mes " ";
+	next;
+
+	if (#AA_ROAM) {
+		set .@roam$, "^00AA00[ON]^000000 Roaming";
+	} else {
+		set .@roam$, "^AA0000[OFF]^000000 Roaming";
+	}
+	if (#AA_ROAM_MODE == 1) {
+		set .@m1$, "^00AA00[ACTIF]^000000 Mode 1 — Centre fixe";
+		set .@m2$, "Mode 2 — Expansif";
+	} else {
+		set .@m1$, "Mode 1 — Centre fixe";
+		set .@m2$, "^00AA00[ACTIF]^000000 Mode 2 — Expansif";
+	}
+
+	switch (select(
+		.@roam$,
+		.@m1$,
+		.@m2$,
+		"Retour"
+	)) {
+	case 1:
+		if (#AA_ROAM) {
+			set #AA_ROAM, 0;
+			dispbottom "[ Autoattack ] Roaming : ^AA0000OFF^000000";
+		} else {
+			set #AA_ROAM, 1;
+			dispbottom "[ Autoattack ] Roaming : ^00AA00ON^000000";
+		}
+		goto L_RoamMenu;
+	case 2:
+		set #AA_ROAM_MODE, 1;
+		set #AA_ROAM, 1;
+		dispbottom "[ Autoattack ] Mode 1 — Centre fixe";
+		goto L_RoamMenu;
+	case 3:
+		set #AA_ROAM_MODE, 2;
+		set #AA_ROAM, 1;
+		dispbottom "[ Autoattack ] Mode 2 — Expansif";
+		goto L_RoamMenu;
+	case 4:
+		goto L_MainMenu;
+	}
+
+// ============================================================
+//  Menu Buffs
+// ============================================================
+L_BuffMenu:
+	set .@count, aa_getbuffcount();
+	if (.@count == 0) {
+		dispbottom "[ Autoattack ] Aucun skill de buff detecte.";
+		goto L_MainMenu;
+	}
+	set .@i, 0;
+	while (.@i < .@count) {
+		set .@skill_list[.@i], aa_getbuffskill(.@i);
+		set .@i, .@i + 1;
+	}
+	L_BuffMenuLoop:
+	mes "[Autoattack — Buffs automatiques]";
+	next;
+	set .@menu$, "";
+	set .@i, 0;
+	while (.@i < .@count) {
+		set .@sid, .@skill_list[.@i];
+		if (aa_skillenabled(.@sid, 1)) {
+			set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
+		} else {
+			set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
+		}
+		set .@i, .@i + 1;
+	}
+	set .@menu$, .@menu$ + "Retour";
+	set .@choice, select(.@menu$);
+	if (.@choice > .@count) goto L_MainMenu;
+	set .@sid, .@skill_list[.@choice - 1];
+	if (aa_skillenabled(.@sid, 1)) {
+		aa_skilltoggle .@sid, 1, 0;
+		dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
+	} else {
+		aa_skilltoggle .@sid, 1, 1;
+		dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
+	}
+	goto L_BuffMenuLoop;
+
+// ============================================================
+//  Menu Skills offensifs
+// ============================================================
+L_AtkMenu:
+	set .@count, aa_getatkcount();
+	if (.@count == 0) {
+		dispbottom "[ Autoattack ] Aucun skill offensif detecte.";
+		goto L_MainMenu;
+	}
+	set .@i, 0;
+	while (.@i < .@count) {
+		set .@skill_list[.@i], aa_getatkskill(.@i);
+		set .@i, .@i + 1;
+	}
+	L_AtkMenuLoop:
+	mes "[Autoattack — Skills offensifs]";
+	next;
+	set .@menu$, "";
+	set .@i, 0;
+	while (.@i < .@count) {
+		set .@sid, .@skill_list[.@i];
+		if (aa_skillenabled(.@sid, 0)) {
+			set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
+		} else {
+			set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
+		}
+		set .@i, .@i + 1;
+	}
+	set .@menu$, .@menu$ + "Retour";
+	set .@choice, select(.@menu$);
+	if (.@choice > .@count) goto L_MainMenu;
+	set .@sid, .@skill_list[.@choice - 1];
+	if (aa_skillenabled(.@sid, 0)) {
+		aa_skilltoggle .@sid, 0, 0;
+		dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
+	} else {
+		aa_skilltoggle .@sid, 0, 1;
+		dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
+	}
+	goto L_AtkMenuLoop;
+
+// ============================================================
+//  Informations
+// ============================================================
+L_InfoMenu:
+	mes "[Autoattack — Informations]";
+	mes " ";
+	mes "Utilisez votre Jeton depuis l'inventaire";
+	mes "pour ouvrir ce menu.";
+	mes " ";
+	mes "Votre personnage :";
+	mes "• Attaque les monstres proches (15 tiles)";
+	mes "• Skills offensifs / Buffs automatiques";
+	mes "• Repos si HP/SP sous seuil (mode repos)";
+	mes "• Se releve si attaque en mode repos";
+	mes "• Roaming mode 1 (fixe) ou 2 (expansif)";
+	mes "• Loot automatique (4 tiles)";
+	mes " ";
+	mes "^AA0000Desactive : PvP, GvG/WoE, BG, Instances^000000";
+	mes "^AA0000Duree : 1h/jour — renouvelé a minuit^000000";
+	next;
+	goto L_MainMenu;
 }
 
-// ============================================================
-//  2. NPC de configuration prontera (meme menu)
-// ============================================================
 prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 	doevent "AutoAttack_Events::OnAAMenuGlobal";
 	end;
