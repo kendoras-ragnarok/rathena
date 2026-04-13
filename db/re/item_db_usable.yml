@@ -88675,15 +88675,10 @@ Body:
       NoGuildStorage: true
     Script: |
       getitem 50000, 1;
-      if (aa_isactive()) {
-        aa_toggle;
-        dispbottom "[ Autoattack ] Désactivé.";
-      } else {
-        aa_toggle;
-        dispbottom "[ Autoattack ] Activé ! Bon farming.";
-      }
+      doevent "AutoAttack_Events::OnAAMenuGlobal";
     Description:
       - "Permet l'utilisation du système d'autoattack."
-      - "Durée : 1 heure par jour."
-      - "Utiliser à nouveau pour désactiver."
-      - "Non échangeable — remis chaque jour à minuit."
+      - "Double-cliquez pour ouvrir le menu de configuration."
+      - "Durée : 1 heure — remis chaque jour à minuit."
+      - "Non échangeable."
+ 

@@ -4,6 +4,9 @@
 #include "battle.hpp"
 #include "clif.hpp"
 #include "unit.hpp"
+#include "skill.hpp"
+#include "status.hpp"
+#include "log.hpp"
 #include <common/showmsg.hpp>
 #include <common/timer.hpp>
 #include <common/utils.hpp>
@@ -15,7 +18,157 @@ static std::unordered_map<uint32, autoattack_state> aa_states;
 static bool aa_zone_blocked(map_session_data* sd) {
 	return map_getmapflag(sd->m, MF_PVP)
 		|| map_getmapflag(sd->m, MF_GVG)
-		|| map_getmapflag(sd->m, MF_BATTLEGROUND);
+		|| map_getmapflag(sd->m, MF_BATTLEGROUND)
+		|| map_getmapdata(sd->m)->instance_id > 0;
+}
+
+// ============================================================
+//  Timer 1h/jour
+// ============================================================
+static int aa_get_time_used(map_session_data* sd) {
+	return (int)pc_readaccountreg(sd, add_str("#AA_TIME_USED"));
+}
+static void aa_set_time_used(map_session_data* sd, int seconds) {
+	pc_setaccountreg(sd, add_str("#AA_TIME_USED"), seconds);
+}
+static void aa_check_timer(map_session_data* sd) {
+	autoattack_state& state = aa_states[sd->id];
+	int64 now = gettick();
+
+	if (DIFF_TICK(now, state.last_time_save) < AA_SAVE_INTERVAL)
+		return;
+
+	int elapsed_sec = (int)(DIFF_TICK(now, state.session_start) / 1000);
+	int total_used  = aa_get_time_used(sd) + elapsed_sec;
+
+	aa_set_time_used(sd, total_used);
+	state.session_start  = now;
+	state.last_time_save = now;
+
+	if (total_used >= AA_MAX_SECONDS) {
+		clif_displaymessage(sd->fd, "[ Autoattack ] Temps AFK epuise pour aujourd'hui.");
+		autoattack_toggle(sd, false);
+		int idx = pc_search_inventory(sd, AA_ITEM_ID);
+		if (idx >= 0)
+			pc_delitem(sd, idx, 1, 0, 0, LOG_TYPE_CONSUME);
+	}
+}
+
+// ============================================================
+//  Skills — auto-detection
+// ============================================================
+void autoattack_get_buff_skills(map_session_data* sd, std::vector<uint16>& out) {
+	out.clear();
+	for (int i = 0; i < MAX_SKILL; i++) {
+		uint16 skill_id = sd->status.skill[i].id;
+		uint8  skill_lv = sd->status.skill[i].lv;
+		if (skill_id == 0 || skill_lv == 0) continue;
+		int inf = skill_get_inf(skill_id);
+		if (inf & INF_PASSIVE_SKILL) continue;
+		if ((inf & INF_SELF_SKILL) || (inf & INF_SUPPORT_SKILL)) {
+			out.push_back(skill_id);
+			if (out.size() >= AA_MAX_SKILLS) break;
+		}
+	}
+}
+
+void autoattack_get_atk_skills(map_session_data* sd, std::vector<uint16>& out) {
+	out.clear();
+	for (int i = 0; i < MAX_SKILL; i++) {
+		uint16 skill_id = sd->status.skill[i].id;
+		uint8  skill_lv = sd->status.skill[i].lv;
+		if (skill_id == 0 || skill_lv == 0) continue;
+		int inf = skill_get_inf(skill_id);
+		if (inf & INF_PASSIVE_SKILL) continue;
+		if ((inf & INF_ATTACK_SKILL) || (inf & INF_GROUND_SKILL)) {
+			out.push_back(skill_id);
+			if (out.size() >= AA_MAX_SKILLS) break;
+		}
+	}
+}
+
+bool autoattack_skill_enabled(map_session_data* sd, uint16 skill_id, bool is_buff) {
+	char key[32];
+	snprintf(key, sizeof(key), is_buff ? "#AAB%d" : "#AAA%d", (int)skill_id);
+	return pc_readaccountreg(sd, add_str(key)) == 1;
+}
+
+void autoattack_skill_toggle(map_session_data* sd, uint16 skill_id, bool is_buff, bool enable) {
+	char key[32];
+	snprintf(key, sizeof(key), is_buff ? "#AAB%d" : "#AAA%d", (int)skill_id);
+	pc_setaccountreg(sd, add_str(key), enable ? 1 : 0);
+}
+
+// ============================================================
+//  Buffs automatiques — timer independant
+// ============================================================
+static void aa_check_buffs(map_session_data* sd) {
+	std::vector<uint16> buffs;
+	autoattack_get_buff_skills(sd, buffs);
+
+	for (uint16 skill_id : buffs) {
+		if (!autoattack_skill_enabled(sd, skill_id, true)) continue;
+
+		sc_type sc = skill_get_sc(skill_id);
+		if (sc != SC_NONE && sd->sc.getSCE(sc) != nullptr) continue;
+
+		uint8 lv = 0;
+		for (int i = 0; i < MAX_SKILL; i++) {
+			if (sd->status.skill[i].id == skill_id) {
+				lv = sd->status.skill[i].lv;
+				break;
+			}
+		}
+		if (lv == 0) continue;
+		if (sd->battle_status.sp < skill_get_sp(skill_id, lv)) continue;
+
+		unit_skilluse_id(reinterpret_cast<block_list*>(sd), sd->id, skill_id, lv);
+	}
+}
+
+static TIMER_FUNC(autoattack_buff_tick) {
+	map_session_data* sd = map_id2sd(id);
+	if (!sd) { aa_states.erase(static_cast<uint32>(id)); return 0; }
+	autoattack_state& state = aa_states[sd->id];
+	if (!state.active) { state.buff_timer_id = INVALID_TIMER; return 0; }
+
+	if (!aa_zone_blocked(sd) &&
+		!pc_ishiding(sd) && sd->npc_id == 0 &&
+		!sd->state.trading && !sd->state.vending) {
+		aa_check_buffs(sd);
+	}
+
+	state.buff_timer_id = add_timer(gettick() + AA_BUFF_CHECK_MS, autoattack_buff_tick, sd->id, 0);
+	return 0;
+}
+
+// ============================================================
+//  Skills offensifs
+// ============================================================
+static void aa_use_atk_skill(map_session_data* sd, struct mob_data* target) {
+	std::vector<uint16> atk_skills;
+	autoattack_get_atk_skills(sd, atk_skills);
+
+	for (uint16 skill_id : atk_skills) {
+		if (!autoattack_skill_enabled(sd, skill_id, false)) continue;
+
+		uint8 lv = 0;
+		for (int i = 0; i < MAX_SKILL; i++) {
+			if (sd->status.skill[i].id == skill_id) {
+				lv = sd->status.skill[i].lv;
+				break;
+			}
+		}
+		if (lv == 0) continue;
+		if (sd->battle_status.sp < skill_get_sp(skill_id, lv)) continue;
+
+		int inf = skill_get_inf(skill_id);
+		if (inf & INF_GROUND_SKILL)
+			unit_skilluse_pos(reinterpret_cast<block_list*>(sd), target->x, target->y, skill_id, lv);
+		else
+			unit_skilluse_id(reinterpret_cast<block_list*>(sd), target->id, skill_id, lv);
+		return;
+	}
 }
 
 // ============================================================
@@ -23,7 +176,7 @@ static bool aa_zone_blocked(map_session_data* sd) {
 // ============================================================
 struct aa_mob_search {
 	map_session_data* sd;
-	struct mob_data* closest;
+	struct mob_data*  closest;
 	int               closest_dist;
 };
 static int aa_mob_iterator(struct block_list* bl, va_list ap) {
@@ -130,54 +283,42 @@ static void aa_roam(map_session_data* sd) {
 
 	if (unit_is_walking(reinterpret_cast<block_list*>(sd)))
 		return;
-
 	if (DIFF_TICK(now, state.roam_last_move) < AA_ROAM_DELAY)
 		return;
 
 	struct map_data* mapdata = map_getmapdata(sd->m);
 	if (!mapdata) return;
 
-	// Tentative 1 : autour de l'origine avec distance min/max
 	for (int attempt = 0; attempt < 20; attempt++) {
 		int dist = AA_ROAM_MIN + (rnd() % (AA_ROAM_RANGE - AA_ROAM_MIN + 1));
 		double angle = (rnd() % 360) * 3.14159265 / 180.0;
 		int rx = state.origin_x + (int)(dist * cos(angle));
 		int ry = state.origin_y + (int)(dist * sin(angle));
-
 		if (rx < 1 || ry < 1) continue;
 		if (rx >= mapdata->xs || ry >= mapdata->ys) continue;
 		if (!map_getcell(sd->m, (int16)rx, (int16)ry, CELL_CHKPASS)) continue;
-
 		unit_walktoxy(reinterpret_cast<block_list*>(sd), (int16)rx, (int16)ry, 0);
 		state.roam_last_move = now;
 		return;
 	}
-
-	// Tentative 2 : autour de la position courante
 	for (int attempt = 0; attempt < 20; attempt++) {
 		int dist = AA_ROAM_MIN + (rnd() % (AA_ROAM_RANGE - AA_ROAM_MIN + 1));
 		double angle = (rnd() % 360) * 3.14159265 / 180.0;
 		int rx = sd->x + (int)(dist * cos(angle));
 		int ry = sd->y + (int)(dist * sin(angle));
-
 		if (rx < 1 || ry < 1) continue;
 		if (rx >= mapdata->xs || ry >= mapdata->ys) continue;
 		if (!map_getcell(sd->m, (int16)rx, (int16)ry, CELL_CHKPASS)) continue;
-
 		unit_walktoxy(reinterpret_cast<block_list*>(sd), (int16)rx, (int16)ry, 0);
 		state.roam_last_move = now;
 		return;
 	}
-
-	// Tentative 3 : fallback — n'importe quelle case walkable dans un grand rayon
 	for (int attempt = 0; attempt < 50; attempt++) {
 		int rx = sd->x + (rnd() % 21) - 10;
 		int ry = sd->y + (rnd() % 21) - 10;
-
 		if (rx < 1 || ry < 1) continue;
 		if (rx >= mapdata->xs || ry >= mapdata->ys) continue;
 		if (!map_getcell(sd->m, (int16)rx, (int16)ry, CELL_CHKPASS)) continue;
-
 		unit_walktoxy(reinterpret_cast<block_list*>(sd), (int16)rx, (int16)ry, 0);
 		state.roam_last_move = now;
 		return;
@@ -200,6 +341,9 @@ static TIMER_FUNC(autoattack_tick) {
 	if (pc_ishiding(sd) || sd->npc_id != 0 || sd->state.trading || sd->state.vending)
 		goto reschedule;
 
+	aa_check_timer(sd);
+	if (!state.active) return 0;
+
 	aa_check_potions(sd);
 	aa_loot(sd);
 
@@ -209,7 +353,6 @@ static TIMER_FUNC(autoattack_tick) {
 		struct mob_data* target = aa_find_closest_mob(sd);
 
 		if (target) {
-			// Detection de blocage seulement quand on a une cible
 			if (sd->x != state.last_x || sd->y != state.last_y) {
 				state.last_x = sd->x;
 				state.last_y = sd->y;
@@ -224,18 +367,16 @@ static TIMER_FUNC(autoattack_tick) {
 			}
 
 			block_list* mob_bl = reinterpret_cast<block_list*>(target);
-			int dist = distance_bl(sd_bl, mob_bl);
+			int dist  = distance_bl(sd_bl, mob_bl);
 			int range = sd->battle_status.rhw.range + 1;
 			if (dist <= range) {
+				aa_use_atk_skill(sd, target);
 				unit_attack(sd_bl, target->id, 1);
-			}
-			else {
+			} else {
 				unit_stop_attack(sd_bl);
 				unit_walktobl(sd_bl, mob_bl, range, 1);
 			}
-		}
-		else {
-			// Pas de mob — reset timer blocage et roam/loot
+		} else {
 			state.last_move_tick = now;
 			state.last_x = sd->x;
 			state.last_y = sd->y;
@@ -245,8 +386,7 @@ static TIMER_FUNC(autoattack_tick) {
 				int loot_dist = distance_bl(sd_bl, reinterpret_cast<block_list*>(loot));
 				if (loot_dist > 1)
 					unit_walktobl(sd_bl, reinterpret_cast<block_list*>(loot), 1, 1);
-			}
-			else {
+			} else {
 				aa_roam(sd);
 			}
 		}
@@ -268,31 +408,57 @@ void autoattack_toggle(map_session_data* sd, bool enable) {
 	if (!sd) return;
 	autoattack_state& state = aa_states[sd->id];
 	if (enable) {
-		if (state.active) { clif_displaymessage(sd->fd, "[ Autoattack ] Deja actif."); return; }
+		if (state.active)        { clif_displaymessage(sd->fd, "[ Autoattack ] Deja actif."); return; }
 		if (aa_zone_blocked(sd)) { clif_displaymessage(sd->fd, "[ Autoattack ] Zone interdite."); return; }
-		int64 now = gettick();
-		state.active = true;
-		state.buff_last_check = (int)now;
+		if (aa_get_time_used(sd) >= AA_MAX_SECONDS) {
+			clif_displaymessage(sd->fd, "[ Autoattack ] Temps AFK epuise pour aujourd'hui.");
+			return;
+		}
+		int64 now                = gettick();
+		state.active             = true;
 		state.hp_potion_last_use = now;
 		state.sp_potion_last_use = now;
-		state.roam_last_move = 0;
-		state.last_move_tick = now;
-		state.origin_x = sd->x;
-		state.origin_y = sd->y;
-		state.last_x = sd->x;
-		state.last_y = sd->y;
-		state.timer_id = add_timer(now + AA_TICK_MS, autoattack_tick, sd->id, 0);
-		clif_displaymessage(sd->fd, "[ Autoattack ] Active. Bon farming !");
-	}
-	else {
+		state.roam_last_move     = 0;
+		state.last_move_tick     = now;
+		state.session_start      = now;
+		state.last_time_save     = now;
+		state.origin_x           = sd->x;
+		state.origin_y           = sd->y;
+		state.last_x             = sd->x;
+		state.last_y             = sd->y;
+		// Timer principal
+		state.timer_id           = add_timer(now + AA_TICK_MS, autoattack_tick, sd->id, 0);
+		// Timer buffs independant — declenche immediatement
+		state.buff_timer_id      = add_timer(now + 100, autoattack_buff_tick, sd->id, 0);
+		int remaining = AA_MAX_SECONDS - aa_get_time_used(sd);
+		int minutes   = remaining / 60;
+		char msg[100];
+		snprintf(msg, sizeof(msg), "[ Autoattack ] Active. Temps restant : %d min.", minutes);
+		clif_displaymessage(sd->fd, msg);
+	} else {
 		if (state.timer_id != INVALID_TIMER) {
 			delete_timer(state.timer_id, autoattack_tick);
 			state.timer_id = INVALID_TIMER;
 		}
+		if (state.buff_timer_id != INVALID_TIMER) {
+			delete_timer(state.buff_timer_id, autoattack_buff_tick);
+			state.buff_timer_id = INVALID_TIMER;
+		}
+		if (state.session_start > 0) {
+			int elapsed = (int)(DIFF_TICK(gettick(), state.session_start) / 1000);
+			int total   = aa_get_time_used(sd) + elapsed;
+			aa_set_time_used(sd, total);
+			state.session_start = 0;
+		}
 		state.active = false;
 		unit_stop_walking(reinterpret_cast<block_list*>(sd), USW_FIXPOS);
 		unit_stop_attack(reinterpret_cast<block_list*>(sd));
-		clif_displaymessage(sd->fd, "[ Autoattack ] Desactive.");
+		int remaining = AA_MAX_SECONDS - aa_get_time_used(sd);
+		if (remaining < 0) remaining = 0;
+		int minutes = remaining / 60;
+		char msg[100];
+		snprintf(msg, sizeof(msg), "[ Autoattack ] Desactive. Temps restant : %d min.", minutes);
+		clif_displaymessage(sd->fd, msg);
 	}
 }
 
@@ -306,7 +472,14 @@ void autoattack_cleanup(map_session_data* sd) {
 	if (!sd) return;
 	auto it = aa_states.find(sd->id);
 	if (it == aa_states.end()) return;
+	if (it->second.active && it->second.session_start > 0) {
+		int elapsed = (int)(DIFF_TICK(gettick(), it->second.session_start) / 1000);
+		int total   = aa_get_time_used(sd) + elapsed;
+		aa_set_time_used(sd, total);
+	}
 	if (it->second.timer_id != INVALID_TIMER)
 		delete_timer(it->second.timer_id, autoattack_tick);
+	if (it->second.buff_timer_id != INVALID_TIMER)
+		delete_timer(it->second.buff_timer_id, autoattack_buff_tick);
 	aa_states.erase(it);
 }

@@ -4,32 +4,38 @@
  */
 
 // ============================================================
-//  1. Distribution automatique à la connexion
+//  1. Events + Menu depuis item
 // ============================================================
 -	script	AutoAttack_Events	-1,{
 	end;
 
 OnPCLoginEvent:
-	if (countitem(50000) > 0) end;
-	getitem 50000, 1;
-	dispbottom "[ Autoattack ] Votre jeton quotidien a ete ajoute a votre inventaire.";
+	set .@today, (gettimestr("%Y%m%d", 8) + 0);
+	if (#AA_LAST_DAY != .@today) {
+		set #AA_LAST_DAY, .@today;
+		set #AA_TIME_USED, 0;
+		if (countitem(50000) == 0) {
+			getitem 50000, 1;
+			dispbottom "[ Autoattack ] Votre jeton quotidien a ete ajoute a votre inventaire.";
+		}
+	}
 	end;
 
-// ============================================================
-//  2. Renouvellement à minuit pour les joueurs connectés
-// ============================================================
 OnClock0000:
-	if (countitem(50000) > 0) end;
-	getitem 50000, 1;
-	dispbottom "[ Autoattack ] Votre jeton quotidien a ete renouvelé.";
+	set .@today, (gettimestr("%Y%m%d", 8) + 0);
+	set #AA_LAST_DAY, .@today;
+	set #AA_TIME_USED, 0;
+	if (countitem(50000) == 0) {
+		getitem 50000, 1;
+		dispbottom "[ Autoattack ] Votre jeton quotidien a ete renouvelé.";
+	}
 	end;
-}
 
-// ============================================================
-//  3. NPC de configuration
-// ============================================================
-prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
+OnAAMenuGlobal:
+	goto L_MainMenu;
+	end;
 
+L_MainMenu:
 	mes "[Autoattack]";
 	mes "Bonjour ^0055FF" + strcharinfo(PC_NAME) + "^000000 !";
 	mes " ";
@@ -42,6 +48,9 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 
 	if (countitem(50000) > 0) {
 		mes "Jeton : ^00AA00Present^000000";
+		set .@remaining, (3600 - #AA_TIME_USED);
+		if (.@remaining < 0) set .@remaining, 0;
+		mes "Temps restant : ^0055FF" + (.@remaining / 60) + " min^000000";
 	} else {
 		mes "Jeton : ^AA0000Absent^000000";
 		mes "Il vous sera remis demain a minuit.";
@@ -54,6 +63,8 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 		"Activer / Desactiver",
 		"Seuil HP pour potions",
 		"Seuil SP pour potions",
+		"Configurer Buffs automatiques",
+		"Configurer Skills offensifs",
 		"Informations",
 		"Fermer"
 	)) {
@@ -62,10 +73,26 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 		if (countitem(50000) == 0) {
 			mes "[Autoattack]";
 			mes "Vous n'avez pas de jeton.";
-			close;
+			next;
+			goto L_MainMenu;
+		}
+		if (#AA_TIME_USED >= 3600) {
+			mes "[Autoattack]";
+			mes "Votre temps AFK est epuise pour aujourd'hui.";
+			next;
+			goto L_MainMenu;
+		}
+		if (aa_mvpcheck()) {
+			mes "[Autoattack]";
+			mes "^FF8C00Attention !^000000 Un MVP est present sur cette map.";
+			mes "L'autoattack est deconseille en presence d'un MVP.";
+			next;
+			if (select("Continuer quand meme", "Annuler") == 2) {
+				goto L_MainMenu;
+			}
 		}
 		aa_toggle;
-		close;
+		goto L_MainMenu;
 
 	case 2:
 		mes "[Autoattack]";
@@ -76,7 +103,7 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 		input .@val, 10, 90;
 		set #AA_HP_THR, .@val;
 		dispbottom "[ Autoattack ] Seuil HP : " + #AA_HP_THR + "%";
-		close;
+		goto L_MainMenu;
 
 	case 3:
 		mes "[Autoattack]";
@@ -87,24 +114,111 @@ prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
 		input .@val, 10, 90;
 		set #AA_SP_THR, .@val;
 		dispbottom "[ Autoattack ] Seuil SP : " + #AA_SP_THR + "%";
-		close;
+		goto L_MainMenu;
 
 	case 4:
+		set .@count, aa_getbuffcount();
+		if (.@count == 0) {
+			mes "[Autoattack]";
+			mes "Aucun skill de buff detecte sur votre personnage.";
+			next;
+			goto L_MainMenu;
+		}
+		set .@i, 0;
+		while (.@i < .@count) {
+			set .@skill_list[.@i], aa_getbuffskill(.@i);
+			set .@i, .@i + 1;
+		}
+		L_BuffMenu:
+		set .@menu$, "";
+		set .@i, 0;
+		while (.@i < .@count) {
+			set .@sid, .@skill_list[.@i];
+			if (aa_skillenabled(.@sid, 1)) {
+				set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
+			} else {
+				set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
+			}
+			set .@i, .@i + 1;
+		}
+		set .@menu$, .@menu$ + "Retour";
+		set .@choice, select(.@menu$);
+		if (.@choice > .@count) goto L_MainMenu;
+		set .@sid, .@skill_list[.@choice - 1];
+		if (aa_skillenabled(.@sid, 1)) {
+			aa_skilltoggle .@sid, 1, 0;
+			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
+		} else {
+			aa_skilltoggle .@sid, 1, 1;
+			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
+		}
+		goto L_BuffMenu;
+
+	case 5:
+		set .@count, aa_getatkcount();
+		if (.@count == 0) {
+			mes "[Autoattack]";
+			mes "Aucun skill offensif detecte sur votre personnage.";
+			next;
+			goto L_MainMenu;
+		}
+		set .@i, 0;
+		while (.@i < .@count) {
+			set .@skill_list[.@i], aa_getatkskill(.@i);
+			set .@i, .@i + 1;
+		}
+		L_AtkMenu:
+		set .@menu$, "";
+		set .@i, 0;
+		while (.@i < .@count) {
+			set .@sid, .@skill_list[.@i];
+			if (aa_skillenabled(.@sid, 0)) {
+				set .@menu$, .@menu$ + "^00AA00[ON]^000000 " + aa_getskillname(.@sid) + ":";
+			} else {
+				set .@menu$, .@menu$ + "^AA0000[OFF]^000000 " + aa_getskillname(.@sid) + ":";
+			}
+			set .@i, .@i + 1;
+		}
+		set .@menu$, .@menu$ + "Retour";
+		set .@choice, select(.@menu$);
+		if (.@choice > .@count) goto L_MainMenu;
+		set .@sid, .@skill_list[.@choice - 1];
+		if (aa_skillenabled(.@sid, 0)) {
+			aa_skilltoggle .@sid, 0, 0;
+			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^AA0000OFF^000000";
+		} else {
+			aa_skilltoggle .@sid, 0, 1;
+			dispbottom "[ Autoattack ] " + aa_getskillname(.@sid) + " : ^00AA00ON^000000";
+		}
+		goto L_AtkMenu;
+
+	case 6:
 		mes "[Autoattack - Informations]";
 		mes " ";
 		mes "Utilisez votre Jeton d'Autoattack depuis";
-		mes "l'inventaire pour activer/desactiver.";
+		mes "l'inventaire pour ouvrir ce menu.";
 		mes " ";
 		mes "Votre personnage :";
 		mes "• Attaque les monstres proches (15 tiles)";
+		mes "• Utilise les skills offensifs actives";
+		mes "• Lance les buffs actives automatiquement";
 		mes "• Ramasse les items au sol (4 tiles)";
 		mes "• Utilise des potions si HP/SP bas";
-		mes "• Se rapproche si le monstre est loin";
 		mes " ";
-		mes "^AA0000Desactive en : PvP, GvG/WoE, BG^000000";
-		close;
+		mes "^AA0000Desactive en : PvP, GvG/WoE, BG, Instances^000000";
+		mes "^AA0000Duree : 1h/jour — renouvelé a minuit^000000";
+		next;
+		goto L_MainMenu;
 
-	case 5:
+	case 7:
 		close;
 	}
+}
+
+// ============================================================
+//  2. NPC de configuration prontera (meme menu)
+// ============================================================
+prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
+	doevent "AutoAttack_Events::OnAAMenuGlobal";
+	end;
 }
