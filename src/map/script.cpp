@@ -28653,7 +28653,6 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF( mesitemicon, "v??" ),
 	BUILDIN_DEF(meshyperlink, "ss"),
 	BUILDIN_DEF(mesemotion,"i"),
-
 #include <custom/script_def.inc>
 
 	{nullptr,nullptr,nullptr},

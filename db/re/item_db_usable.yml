@@ -88663,3 +88663,27 @@ Body:
       NoGuildStorage: true
       NoMail: true
       NoAuction: true
+  - Id: 50000
+    AegisName: AutoAttack_Token
+    Name: Jeton d'Autoattack
+    Type: Usable
+    Weight: 10
+    Flags:
+      NoSell: true
+      NoTrade: true
+      NoStorage: true
+      NoGuildStorage: true
+    Script: |
+      getitem 50000, 1;
+      if (aa_isactive()) {
+        aa_toggle;
+        dispbottom "[ Autoattack ] Désactivé.";
+      } else {
+        aa_toggle;
+        dispbottom "[ Autoattack ] Activé ! Bon farming.";
+      }
+    Description:
+      - "Permet l'utilisation du système d'autoattack."
+      - "Durée : 1 heure par jour."
+      - "Utiliser à nouveau pour désactiver."
+      - "Non échangeable — remis chaque jour à minuit."

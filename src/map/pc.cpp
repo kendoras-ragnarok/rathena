@@ -62,6 +62,7 @@
 #include "status.hpp" // OPTION_*, struct weapon_atk
 #include "storage.hpp"
 #include "unit.hpp" // unit_stop_attack(), unit_stop_walking()
+#include "autoattack.hpp"
 #include "vending.hpp" // struct s_vending
 
 using namespace rathena;
@@ -9851,7 +9852,7 @@ int32 pc_dead(map_session_data *sd,block_list *src)
 		sd->menuskill_id = sd->menuskill_val = 0;
 	//Reset ticks.
 	sd->hp_loss.tick = sd->sp_loss.tick = sd->hp_regen.tick = sd->sp_regen.tick = 0;
-
+	autoattack_cleanup(sd); 
 	if ( sd->spiritball !=0 )
 		pc_delspiritball(sd,sd->spiritball,0);
 	if (sd->soulball != 0)

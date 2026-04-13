@@ -9,3 +9,5 @@
  **/
 
 //BUILDIN_DEF(example,""),
+BUILDIN_DEF(aa_toggle,""),
+BUILDIN_DEF(aa_isactive,""),

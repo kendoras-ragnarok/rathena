@@ -53,7 +53,7 @@
 #include "quest.hpp"
 #include "storage.hpp"
 #include "trade.hpp"
-
+#include "autoattack.hpp"
 using namespace rathena;
 using namespace rathena::server_map;
 void generate_item_cash_yaml();
@@ -2328,6 +2328,7 @@ int32 map_quit(map_session_data *sd) {
 	pc_crimson_marker_clear(sd);
 	pc_macro_detector_disconnect(*sd);
 	chrif_save(sd, CSAVE_QUIT|CSAVE_INVENTORY|CSAVE_CART);
+	autoattack_cleanup(sd);
 	unit_free_pc(sd);
 	return 0;
 }
@@ -5472,7 +5473,7 @@ bool MapServer::initialize( int32 argc, char *argv[] ){
 		add_timer_func_list(parse_console_timer, "parse_console_timer");
 		add_timer_interval(gettick()+1000, parse_console_timer, 0, 0, 1000); //start in 1s each 1sec
 	}
-
+	autoattack_init();
 	return true;
 }
 

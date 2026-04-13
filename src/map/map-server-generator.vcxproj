@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -202,6 +202,7 @@
     <ClInclude Include="battleground.hpp" />
     <ClInclude Include="buyingstore.hpp" />
     <ClInclude Include="cashshop.hpp" />
+	<ClInclude Include="autoattack.hpp" />
     <ClInclude Include="channel.hpp" />
     <ClInclude Include="chat.hpp" />
     <ClInclude Include="chrif.hpp" />
@@ -251,6 +252,7 @@
     <ClCompile Include="battleground.cpp" />
     <ClCompile Include="buyingstore.cpp" />
     <ClCompile Include="cashshop.cpp" />
+	<ClCompile Include="autoattack.cpp" />
     <ClCompile Include="channel.cpp" />
     <ClCompile Include="chat.cpp" />
     <ClCompile Include="chrif.cpp" />

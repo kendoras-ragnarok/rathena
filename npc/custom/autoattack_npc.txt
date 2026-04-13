@@ -1,0 +1,116 @@
+/**
+ * autoattack_npc.npc
+ * Système d'autoattack — Distribution quotidienne + menu de configuration
+ */
+
+// ============================================================
+//  1. Distribution automatique à la connexion
+// ============================================================
+-	script	AutoAttack_Events	-1,{
+	end;
+
+OnPCLoginEvent:
+	set .@today, (gettimestr("%Y%m%d", 8) + 0);
+	if (#AA_LAST_DAY == .@today) end;
+	if (countitem(50000) > 0) end;
+	getitem 50000, 1;
+	set #AA_LAST_DAY, .@today;
+	dispbottom "[ Autoattack ] Votre jeton quotidien a été ajouté à votre inventaire.";
+	end;
+
+// ============================================================
+//  2. Renouvellement à minuit pour les joueurs connectés
+// ============================================================
+OnClock0000:
+	set .@today, (gettimestr("%Y%m%d", 8) + 0);
+	if (#AA_LAST_DAY == .@today) end;
+	if (countitem(50000) > 0) end;
+	getitem 50000, 1;
+	set #AA_LAST_DAY, .@today;
+	dispbottom "[ Autoattack ] Votre jeton quotidien a été renouvelé.";
+	end;
+}
+
+// ============================================================
+//  3. NPC de configuration
+// ============================================================
+prontera,156,184,5	script	Autoattack Configurator	1_F_MARIA,{
+
+	mes "[Autoattack]";
+	mes "Bonjour ^0055FF" + strcharinfo(PC_NAME) + "^000000 !";
+	mes " ";
+
+	if (aa_isactive()) {
+		mes "Statut : ^00AA00Actif^000000";
+	} else {
+		mes "Statut : ^AA0000Inactif^000000";
+	}
+
+	if (countitem(50000) > 0) {
+		mes "Jeton : ^00AA00Présent^000000";
+	} else {
+		mes "Jeton : ^AA0000Absent^000000";
+		mes "Il vous sera remis demain à minuit.";
+	}
+
+	mes " ";
+	next;
+
+	switch (select(
+		"Activer / Désactiver",
+		"Seuil HP pour potions",
+		"Seuil SP pour potions",
+		"Informations",
+		"Fermer"
+	)) {
+
+	case 1:
+		if (countitem(50000) == 0) {
+			mes "[Autoattack]";
+			mes "Vous n'avez pas de jeton.";
+			close;
+		}
+		aa_toggle;
+		close;
+
+	case 2:
+		mes "[Autoattack]";
+		if (#AA_HP_THR == 0) set #AA_HP_THR, 70;
+		mes "Seuil HP actuel : ^0055FF" + #AA_HP_THR + "%^000000";
+		mes "Entrez un nouveau seuil (10 ~ 90) :";
+		next;
+		input .@val, 10, 90;
+		set #AA_HP_THR, .@val;
+		dispbottom "[ Autoattack ] Seuil HP : " + #AA_HP_THR + "%";
+		close;
+
+	case 3:
+		mes "[Autoattack]";
+		if (#AA_SP_THR == 0) set #AA_SP_THR, 30;
+		mes "Seuil SP actuel : ^0055FF" + #AA_SP_THR + "%^000000";
+		mes "Entrez un nouveau seuil (10 ~ 90) :";
+		next;
+		input .@val, 10, 90;
+		set #AA_SP_THR, .@val;
+		dispbottom "[ Autoattack ] Seuil SP : " + #AA_SP_THR + "%";
+		close;
+
+	case 4:
+		mes "[Autoattack — Informations]";
+		mes " ";
+		mes "Utilisez votre Jeton d'Autoattack depuis";
+		mes "l'inventaire pour activer/désactiver.";
+		mes " ";
+		mes "Votre personnage :";
+		mes "• Attaque les monstres proches (9 tiles)";
+		mes "• Ramasse les items au sol (4 tiles)";
+		mes "• Utilise des potions si HP/SP bas";
+		mes "• Se rapproche si le monstre est loin";
+		mes " ";
+		mes "^AA0000Désactivé en : PvP, GvG/WoE, BG^000000";
+		close;
+
+	case 5:
+		close;
+	}
+}
